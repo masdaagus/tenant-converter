@@ -1,0 +1,43 @@
+{
+  "slug": "example",
+  "template": "kofeo",
+  "name": "Example Restaurant",
+  "brandName": "Example",
+  "tagline": "Simply Delicious",
+  "description": "Example restaurant serves delicious food with passion.",
+  "contact": {
+    "phone": "+1234567890",
+    "whatsapp": "1234567890",
+    "email": "hello@example.com",
+    "address": "123 Food Street, Food City",
+    "mapsUrl": ""
+  },
+  "theme": {
+    "primary": "#F4C27A",
+    "accent": "#F4C27A"
+  },
+  "meta": {
+    "title": "Example Restaurant — Delicious Dining",
+    "description": "Example restaurant serves delicious food with passion."
+  },
+  "nav": {
+    "links": [
+      { "label": "Story", "href": "#about" },
+      { "label": "Sip & Bites", "href": "#menu" },
+      { "label": "Gallery", "href": "#gallery" },
+      { "label": "Reviews", "href": "#reviews" },
+      { "label": "Contact us", "href": "#contact" }
+    ],
+    "social": [
+      { "label": "Instagram", "href": "#", "ariaLabel": "Instagram" },
+      { "label": "Twitter", "href": "#", "ariaLabel": "Twitter" }
+    ],
+    "contactLabel": "Reserve A Table"
+  },
+  "pages": {
+    "products": {
+      "slug": "menu",
+      "label": "Menu"
+    }
+  }
+}

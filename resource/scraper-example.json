@@ -1,0 +1,1229 @@
+[
+    {
+    "about": [
+      {
+        "id": "service_options",
+        "name": "Service options",
+        "options": [
+          {
+            "enabled": true,
+            "name": "Outdoor seating"
+          },
+          {
+            "enabled": true,
+            "name": "Delivery"
+          },
+          {
+            "enabled": true,
+            "name": "Takeaway"
+          },
+          {
+            "enabled": true,
+            "name": "Dine-in"
+          }
+        ]
+      },
+      {
+        "id": "highlights",
+        "name": "Highlights",
+        "options": [
+          {
+            "enabled": true,
+            "name": "Great coffee"
+          },
+          {
+            "enabled": true,
+            "name": "Great dessert"
+          },
+          {
+            "enabled": true,
+            "name": "Great tea selection"
+          },
+          {
+            "enabled": true,
+            "name": "Live music"
+          },
+          {
+            "enabled": true,
+            "name": "Live performances"
+          }
+        ]
+      },
+      {
+        "id": "popular_for",
+        "name": "Popular for",
+        "options": [
+          {
+            "enabled": true,
+            "name": "Dinner"
+          },
+          {
+            "enabled": true,
+            "name": "Solo dining"
+          },
+          {
+            "enabled": true,
+            "name": "Good for working on laptop"
+          }
+        ]
+      },
+      {
+        "id": "offerings",
+        "name": "Offerings",
+        "options": [
+          {
+            "enabled": true,
+            "name": "Coffee"
+          },
+          {
+            "enabled": true,
+            "name": "Quick bite"
+          }
+        ]
+      },
+      {
+        "id": "dining_options",
+        "name": "Dining options",
+        "options": [
+          {
+            "enabled": true,
+            "name": "Brunch"
+          },
+          {
+            "enabled": true,
+            "name": "Dinner"
+          },
+          {
+            "enabled": true,
+            "name": "Dessert"
+          },
+          {
+            "enabled": true,
+            "name": "Seating"
+          },
+          {
+            "enabled": true,
+            "name": "Table service"
+          }
+        ]
+      },
+      {
+        "id": "amenities",
+        "name": "Amenities",
+        "options": [
+          {
+            "enabled": true,
+            "name": "Toilet"
+          }
+        ]
+      },
+      {
+        "id": "atmosphere",
+        "name": "Atmosphere",
+        "options": [
+          {
+            "enabled": true,
+            "name": "Casual"
+          },
+          {
+            "enabled": true,
+            "name": "Cosy"
+          },
+          {
+            "enabled": true,
+            "name": "Trendy"
+          }
+        ]
+      },
+      {
+        "id": "crowd",
+        "name": "Crowd",
+        "options": [
+          {
+            "enabled": true,
+            "name": "Groups"
+          },
+          {
+            "enabled": true,
+            "name": "Tourists"
+          },
+          {
+            "enabled": true,
+            "name": "University students"
+          }
+        ]
+      },
+      {
+        "id": "planning",
+        "name": "Planning",
+        "options": [
+          {
+            "enabled": true,
+            "name": "Accepts reservations"
+          }
+        ]
+      },
+      {
+        "id": "payments",
+        "name": "Payments",
+        "options": [
+          {
+            "enabled": true,
+            "name": "Credit cards",
+            "values": [
+              "Mastercard"
+            ]
+          },
+          {
+            "enabled": true,
+            "name": "Debit cards"
+          },
+          {
+            "enabled": true,
+            "name": "NFC mobile payments"
+          }
+        ]
+      },
+      {
+        "id": "children",
+        "name": "Children",
+        "options": [
+          {
+            "enabled": true,
+            "name": "Good for kids"
+          },
+          {
+            "enabled": true,
+            "name": "High chairs"
+          },
+          {
+            "enabled": true,
+            "name": "Kids' menu"
+          }
+        ]
+      },
+      {
+        "id": "parking",
+        "name": "Parking",
+        "options": [
+          {
+            "enabled": true,
+            "name": "Paid parking lot"
+          },
+          {
+            "enabled": true,
+            "name": "Paid street parking"
+          },
+          {
+            "enabled": false,
+            "name": "Parking"
+          }
+        ]
+      }
+    ],
+    "address": "Jl. Taman Apsari No.25, Embong Kaliasin, Kec. Genteng, Surabaya, Jawa Timur 60271",
+    "category": "Coffee shop",
+    "cid": "12536196342566290570",
+    "complete_address": {
+      "borough": "Embong Kaliasin, Genteng",
+      "city": "Surabaya",
+      "country": "ID",
+      "postal_code": "60271",
+      "state": "East Java",
+      "street": "Taman Apsari St No.25"
+    },
+    "credit_cards_accepted": "Mastercard",
+    "data_id": "0x2dd7f9b6fd6cbbf9:0xadf984276937048a",
+    "descriptions": "",
+    "emails": "",
+    "images": [
+      {
+        "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmRBf8ictg-PEr50q0j2vBnER-92DpBdcEF6SiYIns8Bf2CCuFS9sjFa0cQ8oChzqYlGoNm8XJf7Jj0hNY2vLbIp8UroTXXrdSgAKktpYqMV2VLKpFuVD1LwIaFilSqXVwQeq6r=w495-h298-k-no",
+        "title": "All"
+      },
+      {
+        "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWne40qh-0dq9dHWozctUbPlWyEinRWF4IPsJzMBLECgJMJrXVjQNJBzWM05nT5OKQBNGHT3v2y9QufYZAhf_yB2RRfsHXRf6gVUa8Zc7fFg2XOykTKMUk5CwfrLNgftrAVlhxHQZT2ys9ZI=w224-h397-k-no",
+        "title": "Latest"
+      },
+      {
+        "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlGy3W7KptpbiZeygX3yi5_0kFdEhsqYc2jfb-_J8uEMTt6q_CFWgUjqIlR9RjjcVjwYUPlc-GL0MJo_McJZveyC2cEmjuRNX89oJ16HwLOci_s3dTuuQ_MSVB46jVm6ZOFTz1c=w529-h298-k-no",
+        "title": "Videos"
+      },
+      {
+        "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkPkMaMhL56vVyxch9oVzFsnVzBQKDyu9GpA3Al33dhVcnIF1AevAbNhTDArZU1-G38hZ_seUqOI6si-6yxbYO9qkTbZiCtbyxHUvFvVE0GxdbLq30DLc5oW5C64bSsRdx_GNBfXVy--tCm=w397-h298-k-no",
+        "title": "Menu"
+      },
+      {
+        "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmVsXkE9t7fHP1SelSzMTW93IjzsV41PFZSCdZgF8Kl2ifSXXUvYNwui5RocZroFVLzWDPJonK_xEAMLfYnMWTe9NBsi49saQxKqZ3hQIJvrvtSbGqqQch59VwyzxHm8IuyEGkTMA=w224-h298-k-no",
+        "title": "Food & drink"
+      },
+      {
+        "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnAH0J-D-wCRF_ymoAQy88VKNlH-oiuDBsxLmV975PLeilnmM_ItcHsa_A85zbV79z7wWfnBiq3QBEgGJXzG3O0BX8I5BLBkWG8XCWOWHZd2-k3-37AlTlFVBZBQR9MRq4V4DScbg=w397-h298-k-no",
+        "title": "Vibe"
+      },
+      {
+        "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkdqWfmklzbPLOIolRDZ6CFjkCJNwk9sxpVNeN50fWFtxM_NrQWQ6qqHF2Jw1qgFubj3O_aVOP13bO-2Bm0wzb_Q4r7PlcCLYSki23a7fb2getLh8jHEkOUp6NjFl1YB279ge-RTg=w298-h298-k-no",
+        "title": "Iced coffee"
+      },
+      {
+        "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm-b-RZbScB6y6xF7fgm-6tr_8i3lkIaAfYfqFwLfwKmfY1f8nvoFmi7jIoZfs0bK88IsIVY_dB7i9mYHyVFfffdtSKQ5W9nxrpToQ-jg7usVBbQMqcAHlJo4dxGQ_AGlZNdZGmNNQ5pFY=w224-h298-k-no",
+        "title": "Coffee"
+      },
+      {
+        "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkZ0_DkWAi8cU8TUyXDN7P-l-do0zemTzjZQFTVQUvqlLJ70NeBB8ZOPbgWEGf1fIdOmQIWJwx3x5aUzUthaKwOoOzNtD4qBlGA43oUUM5JhkX_-J4kJn3fGh-5-oI-QzFf_kSf=w529-h298-k-no",
+        "title": "By owner"
+      }
+    ],
+    "input_id": "07b24778-c91a-42fb-9ad9-ee073ed1412e",
+    "latitude": "-7.265498",
+    "link": "https://www.google.com/maps/place/Otewekopi/data=!4m7!3m6!1s0x2dd7f9b6fd6cbbf9:0xadf984276937048a!8m2!3d-7.2654984!4d112.7424313!16s%2Fg%2F11s0zfblpp!19sChIJ-bts_bb51y0RigQ3aSeE-a0?authuser=0&hl=en&rclk=1",
+    "longitude": "112.742431",
+    "menu": {
+      "link": "",
+      "source": ""
+    },
+    "open_hours": {
+      "Friday": [
+        "10.00 am–3.00 am"
+      ],
+      "Monday": [
+        "10.00 am–12.00 am"
+      ],
+      "Saturday": [
+        "10.00 am–3.00 am"
+      ],
+      "Sunday": [
+        "10.00 am–3.00 am"
+      ],
+      "Thursday": [
+        "10.00 am–12.00 am"
+      ],
+      "Tuesday": [
+        "10.00 am–12.00 am"
+      ],
+      "Wednesday": [
+        "10.00 am–12.00 am"
+      ]
+    },
+    "order_online": null,
+    "owner": {
+      "id": "100616899176900896409",
+      "link": "https://www.google.com/maps/contrib/100616899176900896409",
+      "name": "Otewekopi (Owner)"
+    },
+    "phone": "0813-2642-8553",
+    "place_id": "ChIJ-bts_bb51y0RigQ3aSeE-a0",
+    "plus_code": "PPMR+RX Embong Kaliasin, Surabaya, East Java",
+    "popular_times": {
+      "Friday": {
+        "0": 43,
+        "1": 26,
+        "10": 2,
+        "11": 2,
+        "12": 4,
+        "13": 4,
+        "14": 5,
+        "15": 6,
+        "16": 8,
+        "17": 13,
+        "18": 22,
+        "19": 36,
+        "2": 11,
+        "20": 51,
+        "21": 65,
+        "22": 70,
+        "23": 64,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "Monday": {
+        "10": 3,
+        "11": 4,
+        "12": 5,
+        "13": 5,
+        "14": 5,
+        "15": 6,
+        "16": 7,
+        "17": 12,
+        "18": 19,
+        "19": 29,
+        "20": 37,
+        "21": 43,
+        "22": 43,
+        "23": 34,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "Saturday": {
+        "0": 62,
+        "1": 37,
+        "10": 3,
+        "11": 4,
+        "12": 5,
+        "13": 5,
+        "14": 6,
+        "15": 7,
+        "16": 11,
+        "17": 20,
+        "18": 33,
+        "19": 53,
+        "2": 18,
+        "20": 74,
+        "21": 93,
+        "22": 100,
+        "23": 91,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "Sunday": {
+        "0": 32,
+        "1": 17,
+        "10": 3,
+        "11": 4,
+        "12": 5,
+        "13": 5,
+        "14": 7,
+        "15": 9,
+        "16": 12,
+        "17": 18,
+        "18": 28,
+        "19": 41,
+        "2": 7,
+        "20": 52,
+        "21": 60,
+        "22": 60,
+        "23": 51,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "Thursday": {
+        "10": 4,
+        "11": 5,
+        "12": 5,
+        "13": 5,
+        "14": 6,
+        "15": 6,
+        "16": 9,
+        "17": 14,
+        "18": 23,
+        "19": 33,
+        "20": 43,
+        "21": 51,
+        "22": 52,
+        "23": 44,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "Tuesday": {
+        "10": 3,
+        "11": 4,
+        "12": 5,
+        "13": 6,
+        "14": 6,
+        "15": 7,
+        "16": 9,
+        "17": 13,
+        "18": 21,
+        "19": 31,
+        "20": 42,
+        "21": 48,
+        "22": 47,
+        "23": 38,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      "Wednesday": {
+        "10": 4,
+        "11": 5,
+        "12": 5,
+        "13": 6,
+        "14": 6,
+        "15": 7,
+        "16": 9,
+        "17": 15,
+        "18": 25,
+        "19": 37,
+        "20": 48,
+        "21": 55,
+        "22": 54,
+        "23": 45,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      }
+    },
+    "price_range": "Rp 25–50K",
+    "reservations": null,
+    "review_count": "4521",
+    "review_rating": "4.800000",
+    "reviews_link": "",
+    "reviews_per_rating": {
+      "1": 73,
+      "2": 22,
+      "3": 57,
+      "4": 272,
+      "5": 4097
+    },
+    "status": "",
+    "street_view_url": "",
+    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmRBf8ictg-PEr50q0j2vBnER-92DpBdcEF6SiYIns8Bf2CCuFS9sjFa0cQ8oChzqYlGoNm8XJf7Jj0hNY2vLbIp8UroTXXrdSgAKktpYqMV2VLKpFuVD1LwIaFilSqXVwQeq6r=w408-h245-k-no",
+    "timezone": "Asia/Jakarta",
+    "title": "Otewekopi",
+    "user_reviews": [
+      {
+        "Description": "This is my third times here and I alwaaays feel sooo comfortable ♡ the foods are so affordable with the vibes",
+        "Images": [
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmOnUn527ixSw0o-A5ciH29YDNv1acOlRl37BgvBMgU2iZ2uZMLGW0MBBvMthdnL8gWBpRV87A4sOlXWOdyu13s3BIUbxy5KvEkNtaQIcgovwdlF1rxKVm-ppPACA_D1sMNMmLAVvLXX5ZgG=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmPQKIF0waJp9KIFPPj-Fdz5QJfItNLrI7sRmvoLA_qAmcaLVuuiPt4dPPzuOO2MwsccnV1Jk9ifmnUo7JHD2aU_drPMi-pdWiJITeDGvyCqa2VoNimmr9MF5r_jEku_FjjRyWApc7SVoy1x=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmNkb9bp82LXPGn1RWt8__VjOIhXOu4FgdMuK7qTbfUtrkU7v3mhjqM1chbw6PKHJarsF1c5jjJ14AEmt3KzHq9ioX1IKBT7kyukodRVi9W75V5VYEpk9A866w3rD10lA_YJP7XS9CFMPMbL=k-no"
+        ],
+        "Name": "Dewi Ayu Lestari",
+        "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJH3xUTCQXmTuTbcUtLLGQ3EXqw8qXBlaWun4qWzC3HAjikjQ=s120-c-rp-mo-br100",
+        "Rating": 5,
+        "When": "a month ago",
+        "author_url": "https://www.google.com/maps/contrib/114641633548849367168/reviews?hl=en-GB",
+        "language": "en",
+        "posted_at_unix_micros": 1779546404297369,
+        "published_at": "2026-05-23T14:26:44.297369Z",
+        "rating_float": 5,
+        "rating_scale": 5,
+        "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pKU1NFTjViblpEWmpKeGFUaFVVMHBNY21waVEwRRAB",
+        "source": "Google",
+        "text_original": "This is my third times here and I alwaaays feel sooo comfortable ♡ the foods are so affordable with the vibes",
+        "text_translated": "",
+        "translated_lang": "",
+        "updated_at_unix_micros": 1779546404297369
+      },
+      {
+        "Description": "The service it's fully good. Good coffe, i buy one baileys coffe w extra shoots. i recommend this place for hanging out w friendd also family",
+        "Images": [
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmN2tDEV50Cd3ST1Xi1FDudS65GKfowCnDK2ch3GgmFzZbq5-eReGLlFqBadGn1Z90kkEXkVPwssmPKpACI_7JWMoeiRahVCa9ORfMN0VHDqfcwBocL_3aKoiEbBfAOoHU56hq9hdaCThq8=k-no"
+        ],
+        "Name": "Yasmin File",
+        "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocIXB_vvK3aOMIa49a5sTr9pdP95O1uH5z7QyQ3RWlZzqSPC=s120-c-rp-mo-br100",
+        "Rating": 5,
+        "When": "4 months ago",
+        "author_url": "https://www.google.com/maps/contrib/113371207497247302106/reviews?hl=en-GB",
+        "language": "en",
+        "posted_at_unix_micros": 1770987838893578,
+        "published_at": "2026-02-13T13:03:58.893578Z",
+        "rating_float": 5,
+        "rating_scale": 5,
+        "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pGYVkxQXhSR1U1VGt4aVJIQnVla1F0ZGtGUVYxRRAB",
+        "source": "Google",
+        "text_original": "The service it's fully good. Good coffe, i buy one baileys coffe w extra shoots. i recommend this place for hanging out w friendd also family",
+        "text_translated": "",
+        "translated_lang": "",
+        "updated_at_unix_micros": 1770987838893578
+      },
+      {
+        "Description": "good vibes, good place, ada dj live musicnya, funn 10/10🫰",
+        "Images": [
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmO8Cr73BqC8Bw9bDN2-eh6UMgBsg1Q_EIsT5HS2H0Ed2-qZO-VFVTN2QKr66MtLiXv-TM9LQchu53cuD9Z-bNIP-jVZ9L_d6v6X86jLErenGs6jF_wYVseBYvugi70XxL3MjVK4fpBBXXIJ=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmOEVo5SUWkP0n6kL4WIIaV0jEwgg-wUsgJO-xims6QTxBYngkYj3JXC4O1yosq_VDukFVngGPwntFdmrhtu4yWt2-VfUzMo4GLah5l-LLtQwqvtno6b0-9SmNVhOjzuzS7Go8cyoQh7_TZ0=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmN60yJ9iSbSz0P8JF6g1CQ3bPx0oQpxR4unx05Xaw6bl5WmX_j-56sXjL7IP9JfIe1It0riMQrVbEvi6KsKTJd1tM-bxmAScw9QFgIF9SmaEzNANvexJy-ib1Nd8FmGjutlecYGElI5a-U=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmOjRID-onyuleyYsfxxDWD4GNmNDhNSPNwDh0JXrKiq3LnDlridPUOPIR4wKlKPNg-ot8jn7nlTJ84_8FPuonUjFF9XYE_yVu-J781UzgvDvI4fh-xiEkW2cUM_JCos6871kj6-YXwc9mnX=k-no"
+        ],
+        "Name": "Siti Nur Halizah",
+        "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjXyjh38LoxiAs18YgEdSPN-esVF-C5fDvxyh9xhgLqORHSkHeDA=s120-c-rp-mo-br100",
+        "Rating": 5,
+        "When": "3 months ago",
+        "author_url": "https://www.google.com/maps/contrib/117192342135966973303/reviews?hl=en-GB",
+        "language": "en",
+        "posted_at_unix_micros": 1774024875644304,
+        "published_at": "2026-03-20T16:41:15.644304Z",
+        "rating_float": 5,
+        "rating_scale": 5,
+        "review_id": "Ci9DQUlRQUNvZENodHljRjlvT204elgzZ3hkVXRGV2tKQlgxa3hPVVZ3VEhKTWNFRRAB",
+        "source": "Google",
+        "text_original": "good vibes, good place, ada dj live musicnya, funn 10/10🫰",
+        "text_translated": "",
+        "translated_lang": "",
+        "updated_at_unix_micros": 1774024875644304
+      },
+      {
+        "Description": "Its a good place to hang out with ur friend\nVery recomended",
+        "Images": [
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmPtOv9F89I_P21uWBsgJL6LME8U78oBwWB8DjtocAlnkY0DixztLoBZQDaK2ns9MRg1kfHpF6f0HmRMFvrYiAKe8QCCcqRQmt7IDNCPneSsyvA2BjiltL_SjT1Z5cHGFrWGPAm53pBcCGUc=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmNnpBl63ge9Q-d8LyD9OET52JDRHcsg_ZttfMUp1CswOKqeGYGMA4se9jmh9Z0h6WGt-TqPxoGWTTCVbFvpZ6SwoYQTLMM8cT76emR48vaTl2dkMYYNGGfUWRGzaKb2ISuuRZ8DnZXcnkyd=k-no"
+        ],
+        "Name": "Oronyx",
+        "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjULPls02BA4fzkVkkMkSonYOVKtXV4TwMeVsDjclgS68d6jUTg=s120-c-rp-mo-br100",
+        "Rating": 5,
+        "When": "6 months ago",
+        "author_url": "https://www.google.com/maps/contrib/104205332881137751672/reviews?hl=en-GB",
+        "language": "en",
+        "posted_at_unix_micros": 1766845408963116,
+        "published_at": "2025-12-27T14:23:28.963116Z",
+        "rating_float": 5,
+        "rating_scale": 5,
+        "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25WbU1qVnJOaTFOVWpWS1ZVdzFhV0ZOZFhOSFExRRAB",
+        "source": "Google",
+        "text_original": "Its a good place to hang out with ur friend\nVery recomended",
+        "text_translated": "",
+        "translated_lang": "",
+        "updated_at_unix_micros": 1766845538288080
+      },
+      {
+        "Description": "the atmosphere is really nice, there ia live music, the drinks taste really good, and you can borrow uno card🌟🌟",
+        "Images": [
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmMvUJcA7LFKlmGPLph8C2k_L6rdWiIgmtd7ufHbHWOsvxHya_9FjQ17O0QxmUsiiztf_C2cso5ACZZCQGm-34OMjYhzf50FZZIWNhwFxHv4nES_A92JvXVCaibYXmPxxFsvwogjerhcrrxq=k-no"
+        ],
+        "Name": "Firna Novelia",
+        "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjU2tK4qhDTKTAxblTY0MwP9Qy8x2ZivpaMmR1-anOY0c6SLjNts9g=s120-c-rp-mo-br100",
+        "Rating": 5,
+        "When": "3 months ago",
+        "author_url": "https://www.google.com/maps/contrib/105257915427061612492/reviews?hl=en-GB",
+        "language": "en",
+        "posted_at_unix_micros": 1773755063140018,
+        "published_at": "2026-03-17T13:44:23.140018Z",
+        "rating_float": 5,
+        "rating_scale": 5,
+        "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21aUldXUmpNR0pNYW0xU1RYYzBiRVZvWDNGMlRWRRAB",
+        "source": "Google",
+        "text_original": "the atmosphere is really nice, there ia live music, the drinks taste really good, and you can borrow uno card🌟🌟",
+        "text_translated": "",
+        "translated_lang": "",
+        "updated_at_unix_micros": 1773755063140018
+      },
+      {
+        "Description": "Good vibes, delicious food, nice environment + live music so entertaining",
+        "Images": [
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmP3I9RBN3vcglbWPHlECFVDELe5Gq1QnGHWF2_43-Q02MbEyNNvxoY0TQbCW12gshMY9dp8_iR0cw_CSKeU9wuqHKJjHekimU1qwrN9shYgZ-9npmhtdLV9TnDh0mI8D3rbeZpBtuZVjyMi=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmPBMYWNw5Pq8HI3qR9HLADLeGQ82awwLRXcuNWFeoy7Uw4qM4Y-mZo_UUGkNUthZL6pM8k752cTqJtmujlI3SlsVnB4H2GNtYhA2V7FBWZJLBdVtKNh6c7THuU07kakQnjF7Uq1dXxW32zR=k-no"
+        ],
+        "Name": "devl akbarjoe",
+        "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjX_pw79__O3hi-dBrMP8PYo-CGDkzB6u1QYsz2aH3xWdBrFAD_p=s120-c-rp-mo-br100",
+        "Rating": 5,
+        "When": "5 months ago",
+        "author_url": "https://www.google.com/maps/contrib/107735648201899169317/reviews?hl=en-GB",
+        "language": "en",
+        "posted_at_unix_micros": 1768917740438931,
+        "published_at": "2026-01-20T14:02:20.438931Z",
+        "rating_float": 5,
+        "rating_scale": 5,
+        "reply_language": "id",
+        "reply_posted_at_unix_micros": 1768965253000000,
+        "reply_text": "Thank you so much for your positive review, Sis! We're so happy to hear about your positive experience and hope you always have a pleasant visit. We look forward to welcoming you back!✨😊\n\nRegards,\nOtewe Kopi",
+        "reply_text_original": "Terima kasih banyak atas ulasan positifnya, Kak! Kami sangat senang mendengar pengalaman baik kakak dan berharap kakak selalu merasa nyaman saat berkunjung. Kami tunggu kedatangan kakak kembali di sini!✨😊\n\nSalam,\nOtewe Kopi",
+        "reply_translated_lang": "en",
+        "reply_updated_at_unix_micros": 1768965253000000,
+        "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2twaVZqQnJZVmMzVlc5dlZqVTRVRjlsTWtoUFZsRRAB",
+        "source": "Google",
+        "text_original": "Good vibes, delicious food, nice environment + live music so entertaining",
+        "text_translated": "",
+        "translated_lang": "",
+        "updated_at_unix_micros": 1768917740438931
+      },
+      {
+        "Description": "I ordered the Nasi Beef Truffle and it was served steaming hot. The beef tasted more like black pepper beef. The beef was sweet, tender with a tinge of tartness and peppery hot. I'd prefer a larger portion though.\n\nThe ambience was lovely with alfresco dining. Perfect place to hangout with friends or with your significant other.",
+        "Images": [
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmOifQ_LCa8zhCRW-V5dcx0hNQQ5nwMA0CuzcePLT9zg50US-jMuH3q6yRfkfORBOUxhpTDG61oPOzUyxMGkHAXq3Mv47t79icZtMeSU4UNsZ5ip795gBNDVEXKdgeUEC4g_waI=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmOlTeGHs0q9lItZ5BgsIi3W_XrLgQ9HoxRdQNzupp5kcJ9UrOVZTbHS_yuSvjBIQZ4RAULp8Kf6aJgZ9mMz6DRFTRGIEHSNWCg9rnXrt2Gx_xJ69TcSlhTR5F3LpuLt9-1_vzuxhQ=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmOMWO5nFjQNQP8LHmYcQPNy0VhGkK3B_S1L6kSwGG2rgRfchRgYFZYVBPFFlWAX7YRQ6m2KGQqItmREdJWw6nRU5aj_jN88jEQj6c5_DbISzwA9fRS-MKHHJUCyp2tIjD7QdJcs=k-no"
+        ],
+        "Name": "Martin Chong",
+        "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjUBLBFu_Kdsjb8MmqV0ifuo7e4Jdw_xZCAPsyBHbZcfZ5Em6OJv8Q=s120-c-rp-mo-ba12-br100",
+        "Rating": 5,
+        "When": "4 years ago",
+        "author_url": "https://www.google.com/maps/contrib/102356569617277974105/reviews?hl=en-GB",
+        "language": "en",
+        "posted_at_unix_micros": 1655379927040218,
+        "published_at": "2022-06-16T11:45:27.040218Z",
+        "rating_float": 5,
+        "rating_scale": 5,
+        "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNPamRYSDFRRRAB",
+        "source": "Google",
+        "text_original": "I ordered the Nasi Beef Truffle and it was served steaming hot. The beef tasted more like black pepper beef. The beef was sweet, tender with a tinge of tartness and peppery hot. I'd prefer a larger portion though.\n\nThe ambience was lovely with alfresco dining. Perfect place to hangout with friends or with your significant other.",
+        "text_translated": "",
+        "translated_lang": "",
+        "updated_at_unix_micros": 1655379927040218
+      },
+      {
+        "Description": "the location is very strategic in the middle of the town, the food and beverage is worth the price, but i ordered less sugar beverage but for me it’s like a normal sweetness.",
+        "Images": [
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmPFLb47knSGsEf58rrpoDJ3NOXr_BbGdRfrRGWGpj9LMKSMcmfkZhBXbh3y5kprRTcQ0NcDFZVXAXxZb9bDH6QYNNh_ZmNjgMgacOjS4FKYMFNCAGQqTXYbzyQxpDkOvNcH3uDw4NNM7TYZ=k-no"
+        ],
+        "Name": "Adhi Nur M",
+        "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocL-kMH7RYreNWwS7D8G-Gk-mJUKAByTxZYXXov1ELcyqF8pEn2W=s120-c-rp-mo-br100",
+        "Rating": 5,
+        "When": "8 months ago",
+        "author_url": "https://www.google.com/maps/contrib/102238495828553660204/reviews?hl=en-GB",
+        "language": "en",
+        "posted_at_unix_micros": 1762936040269622,
+        "published_at": "2025-11-12T08:27:20.269622Z",
+        "rating_float": 5,
+        "rating_scale": 5,
+        "reply_language": "id",
+        "reply_posted_at_unix_micros": 1763112186000000,
+        "reply_text": "Thank you very much for your review. We apologize for any inconvenience you experienced.\n\nWe hope you'll visit again so we can provide you with a more satisfying experience.\n\nRegards,\nOtewe Kopi",
+        "reply_text_original": "Terima kasih banyak atas ulasan yang kakak berikan. Kami mohon maaf atas ketidaknyamanan yang kakak alami. \n\nKami berharap kakak bersedia berkunjung kembali, agar kami dapat memberikan pengalaman yang lebih memuaskan.\n\nSalam,\nOtewe Kopi",
+        "reply_translated_lang": "en",
+        "reply_updated_at_unix_micros": 1763112186000000,
+        "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tSQ2EwMU1VSGxQVlVkcVlXWlNZbFJQYzI1WmRtYxAB",
+        "source": "Google",
+        "text_original": "the location is very strategic in the middle of the town, the food and beverage is worth the price, but i ordered less sugar beverage but for me it’s like a normal sweetness.",
+        "text_translated": "",
+        "translated_lang": "",
+        "updated_at_unix_micros": 1762936040269622
+      }
+    ],
+    "user_reviews_extended": null,
+    "website": "https://www.instagram.com/otewe.kopi"
+  },
+    {
+        "about": [
+            {
+                "id": "service_options",
+                "name": "Service options",
+                "options": [
+                    {
+                        "enabled": true,
+                        "name": "Outdoor seating"
+                    },
+                    {
+                        "enabled": true,
+                        "name": "No-contact delivery"
+                    },
+                    {
+                        "enabled": true,
+                        "name": "Delivery"
+                    },
+                    {
+                        "enabled": true,
+                        "name": "On-site services"
+                    },
+                    {
+                        "enabled": true,
+                        "name": "Takeaway"
+                    },
+                    {
+                        "enabled": true,
+                        "name": "Dine-in"
+                    }
+                ]
+            },
+            {
+                "id": "accessibility",
+                "name": "Accessibility",
+                "options": [
+                    {
+                        "enabled": false,
+                        "name": "Wheelchair-accessible entrance"
+                    }
+                ]
+            },
+            {
+                "id": "offerings",
+                "name": "Offerings",
+                "options": [
+                    {
+                        "enabled": true,
+                        "name": "Coffee"
+                    },
+                    {
+                        "enabled": true,
+                        "name": "Vegetarian options"
+                    }
+                ]
+            },
+            {
+                "id": "dining_options",
+                "name": "Dining options",
+                "options": [
+                    {
+                        "enabled": true,
+                        "name": "Breakfast"
+                    },
+                    {
+                        "enabled": true,
+                        "name": "Brunch"
+                    },
+                    {
+                        "enabled": true,
+                        "name": "Lunch"
+                    },
+                    {
+                        "enabled": true,
+                        "name": "Dinner"
+                    },
+                    {
+                        "enabled": true,
+                        "name": "Dessert"
+                    },
+                    {
+                        "enabled": true,
+                        "name": "Seating"
+                    }
+                ]
+            },
+            {
+                "id": "amenities",
+                "name": "Amenities",
+                "options": [
+                    {
+                        "enabled": true,
+                        "name": "Gender-neutral toilets"
+                    },
+                    {
+                        "enabled": true,
+                        "name": "Toilet"
+                    },
+                    {
+                        "enabled": true,
+                        "name": "Wi-Fi"
+                    }
+                ]
+            },
+            {
+                "id": "crowd",
+                "name": "Crowd",
+                "options": [
+                    {
+                        "enabled": true,
+                        "name": "Family friendly"
+                    }
+                ]
+            },
+            {
+                "id": "planning",
+                "name": "Planning",
+                "options": [
+                    {
+                        "enabled": true,
+                        "name": "Accepts reservations"
+                    }
+                ]
+            },
+            {
+                "id": "payments",
+                "name": "Payments",
+                "options": [
+                    {
+                        "enabled": true,
+                        "name": "Credit cards",
+                        "values": [
+                            "Mastercard",
+                            "VISA"
+                        ]
+                    },
+                    {
+                        "enabled": true,
+                        "name": "Debit cards"
+                    }
+                ]
+            },
+            {
+                "id": "children",
+                "name": "Children",
+                "options": [
+                    {
+                        "enabled": true,
+                        "name": "Good for kids"
+                    },
+                    {
+                        "enabled": true,
+                        "name": "High chairs"
+                    },
+                    {
+                        "enabled": true,
+                        "name": "Kids' menu"
+                    }
+                ]
+            },
+            {
+                "id": "parking",
+                "name": "Parking",
+                "options": [
+                    {
+                        "enabled": true,
+                        "name": "Free parking lot"
+                    },
+                    {
+                        "enabled": true,
+                        "name": "On-site parking"
+                    },
+                    {
+                        "enabled": true,
+                        "name": "Paid parking lot"
+                    },
+                    {
+                        "enabled": true,
+                        "name": "Paid street parking"
+                    }
+                ]
+            },
+            {
+                "id": "pets",
+                "name": "Pets",
+                "options": [
+                    {
+                        "enabled": true,
+                        "name": "Dogs allowed"
+                    },
+                    {
+                        "enabled": true,
+                        "name": "Dogs allowed outside"
+                    }
+                ]
+            }
+        ],
+        "address": "Jl. Jambi No.21, RT.003/RW.05, Darmo, Wonokromo, Surabaya, East Java 60241",
+        "category": "Coffee shop",
+        "cid": "7427906741507005252",
+        "complete_address": {
+            "borough": "Darmo, Wonokromo",
+            "city": "Surabaya",
+            "country": "ID",
+            "postal_code": "60241",
+            "state": "East Java",
+            "street": "Jl. Jambi No.21, RT.003/RW.05"
+        },
+        "credit_cards_accepted": "Mastercard, VISA",
+        "data_id": "0x2dd7fbe99abf3bb9:0x671539d3a0411b44",
+        "descriptions": "",
+        "emails": "",
+        "images": [
+            {
+                "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlJjw8ngPRfh3r95YMMZ3KcCknpLu4I94vkDMuXK-4QEObq0WrCEs80r5qw9oZExNz2uuNAe55GL4sJpmLGvwKHjCoIG0_8dFj8NKupZM9y6p-6npSWssZVdRL8zMqfGx_QLaO_5nFsXPbD=w448-h298-k-no",
+                "title": "All"
+            },
+            {
+                "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnDUrIgSniwGl6JU5W-R6BqfK4x93NqhBqLKjBxFy58FWeYe_J2DFDlN2y8vK0txIae3QpzYbFXDCmHPuzZOqJV1MsFvmXu5xtTPbsIfFCCS6XPQzW3084OPI7WsWuNgaMJUJ7JLWRwtRLW=w224-h500-k-no",
+                "title": "Latest"
+            },
+            {
+                "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlw9rPZCmp2y2PKwkgapl9W02lMpsIrv2UaAylFbuWMLXsV-NrPbXNam-YHjlBPrPlDHTZuOiR4TMBPhpkSip6OpEEiu9hpgK2fQj9cqfr21zKGCDqqfFjE4E3TkRjthFp_gkz-=w224-h398-k-no",
+                "title": "Videos"
+            },
+            {
+                "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk8sLqUHVQqEgwfYtpkYBYd2gwlsv8IK9QVygTLYBHEUSDlP5-FLetR9JNyHG8NblHSrrBOUB9sc3UuBC4wBjyifF9trd9ZF1XDwBlCgyvhdcL7I-2naDZI1uNbj82Tni9xhxglVUtToXDZ=w224-h397-k-no",
+                "title": "Menu"
+            },
+            {
+                "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnMQ5c7vqSS3KP5TLyJkdArmRkix7wwt0roI_7KsAPtATNmIVThRwSr7Brl1xWnJtLIHya6w01E6HFFMKLqkdZ89jmZCPeBSPJEJVGea3ELZ4Vqp6VeyDI8sx3ayalsKOaRRoeF=w397-h298-k-no",
+                "title": "Food & drink"
+            },
+            {
+                "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlINDmOfnhw8rBVBlSdMad3HPloP21uNRm6RVZ5poToaPyb2MxfYKirRmyjxTW-dbWkNxegIoEIC7WcLLoCnYYTCuSN4vB824h2uNak3XTPpV4LkpYhXWiDtzJ97rltLMWAzCxY=w224-h398-k-no",
+                "title": "Vibe"
+            },
+            {
+                "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlQCFBNheCbqqepAITFGR-Uro8jftPQ97FmltY44VKN8FlpvWehrQAMyagQ3p6msOAYMt9wBMLLscPdaEr5XpB_Lf-rGFLAMkyuM79FDyh_Qn7ol8FGzsJ--X0FpH26wMxDoL84tRtXXK8k=w224-h397-k-no",
+                "title": "Iced coffee"
+            },
+            {
+                "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkfq-2THn72yuO1bDwBI9uqGuwzk35enuxpaQdq-xx9Wpx1SBkHhQ346B-NbB9DxgRp885eceHVNl4vkXrxB4lO0SX5ZWJLDUIWQ-hP-q4MDWfhjG-FmOwgF-r71c98HMks_JU=w224-h298-k-no",
+                "title": "Cappuccino"
+            },
+            {
+                "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkIucp4eD5r_yj7rBuzM9hOnkkjrwdvY5mfVMHRvYWmJ_LknW1f-fypMdG7jHU4sOPa8lI7Gu_SvyBv2cGesrsK2RK4Z02T3C-fvAvqBgR8-rK0KbnfBRfc1AYtLIF9O3VzB3Z3jZrgDgNl=w224-h398-k-no",
+                "title": "Carrot cake"
+            },
+            {
+                "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnnBHAEEupRjv6TVp_O_xHCrGVS4Hg6URoUwMxkVnnsFlQm3H9ThIi4KWU_6yr-ljBkv1U_h_jQHiRj1swmFmYLwPOvsIMQxhu-UdK8uqxujMTUCyEEsadNw5pCtVF2tJXvhn6W=w529-h298-k-no",
+                "title": "Coffee"
+            },
+            {
+                "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkA8_DfS-NpPFwMqMJNxNS6-0dMXSVFU78QnsEx4NwuaZooU83IbdBSdDJF_DNi_SiAfxLU_lW6X-IYrEk2i0ie4M_4aMMIZezt5FAytgZ_HS_VSp07-td6Ysu6gVPOhFV506o=w397-h298-k-no",
+                "title": "Eggs Benedict"
+            },
+            {
+                "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkaWrPpE75pSLHXEPmzEq2qZPxkRp360nkQtFPVgDbsP5vS3h0GJh8CBifwnnd1Lzd19__DIQ9WXrQCc-96xiP4oYqH6PWc3_flG10hw2oBxzhheJDtGPBI0OLOI_isNhYfCZ9S=w397-h298-k-no",
+                "title": "Avocado toast"
+            },
+            {
+                "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnzg1j2nhWuU0cq20hQXcw5M3_u01Nr6aAbYAgSRykRvRDxYtJBauIw42MsNvyHupWgZ2TP4hDPDVhgaUfKsCNqofcMZgSyvHKHjOSD4mN_bOBJunoLMfgbfZI4TZzYWtMtyRYD=w224-h298-k-no",
+                "title": "Cheesecake"
+            },
+            {
+                "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmo9AZb2TbadN0QJLf-5n2iEr4I9KIPqSniwtcmkz4vfFYlKuEzcLN-YAKi9aT51hCggzK2vXIJM30MHivR5xxIRwrWSQX_5Cz3ajpxQHQRTzo1LR7WH8A9wxdeX0t6ZJqxOFyb=w224-h397-k-no",
+                "title": "Cold brew coffee"
+            },
+            {
+                "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk4Z_ZN_BBbSyGCXRIzfRcbvZUfRbnkmJgrPLPxsJ3bHezwRbqKqpVvgBuR2hnSmyhyQocd7aVqGUni_hCZq7kr9LyTrnm9y_lm-E0hw1CjZS1f_9TH4TWb2e7939Qpf459Vg=w224-h338-k-no",
+                "title": "By owner"
+            },
+            {
+                "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn04bmMa99Nw_L0WBXc9OKGnYlr09N4o865GL0Vfjh8KPO123C6ldh18Z-2CLGrhrf8ZzaFDBxhVnRVrE0_pk0zelBvot92PX0aOxARBFuZZI2KcHnvr6pTTb3USuFXCDVOxAM=w224-h298-k-no-pi-1.1570847-ya299.51483-ro-0.03446208-fo100",
+                "title": "Street View & 360°"
+            }
+        ],
+        "input_id": "432589e5-0988-4d73-9555-68f5a8c205c9",
+        "latitude": "-7.292788",
+        "link": "https://www.google.com/maps/place/V%C3%B6lks+Coffee+%7C+Specialty+Coffee/data=!4m7!3m6!1s0x2dd7fbe99abf3bb9:0x671539d3a0411b44!8m2!3d-7.2927885!4d112.7342035!16s%2Fg%2F11cm0x4dpf!19sChIJuTu_mun71y0RRBtBoNM5FWc?authuser=0&hl=en&rclk=1",
+        "longitude": "112.734203",
+        "menu": {
+            "link": "",
+            "source": ""
+        },
+        "open_hours": {
+            "Friday": [
+                "7.00 am–9.00 pm"
+            ],
+            "Monday": [
+                "7.00 am–9.00 pm"
+            ],
+            "Saturday": [
+                "7.00 am–9.00 pm"
+            ],
+            "Sunday": [
+                "7.00 am–9.00 pm"
+            ],
+            "Thursday": [
+                "7.00 am–9.00 pm"
+            ],
+            "Tuesday": [
+                "7.00 am–9.00 pm"
+            ],
+            "Wednesday": [
+                "7.00 am–9.00 pm"
+            ]
+        },
+        "order_online": null,
+        "owner": {
+            "id": "108860982373822664842",
+            "link": "https://www.google.com/maps/contrib/108860982373822664842",
+            "name": "Völks Coffee | Specialty Coffee (Owner)"
+        },
+        "phone": "0811-3066-881",
+        "place_id": "ChIJuTu_mun71y0RRBtBoNM5FWc",
+        "plus_code": "PP4M+VM Darmo, Surabaya, East Java",
+        "popular_times": {},
+        "price_range": "Rp 25–75K",
+        "reservations": null,
+        "review_count": "1534",
+        "review_rating": "4.500000",
+        "reviews_link": "",
+        "reviews_per_rating": {
+            "1": 32,
+            "2": 23,
+            "3": 105,
+            "4": 384,
+            "5": 990
+        },
+        "status": "",
+        "street_view_url": "",
+        "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHN9MauZwT8TmQwOY6Np8AfQDT6Htmsx_GjZ7zgqlnsF9jdGfT2FH9cMG6jO6rURV3fL3myt9WrLwTY75gQRwWUNjr42-ktxmu12kUfLbqY_8jue680Pq76qtMqD3QPwUYcNHk6zzrkLAne=w408-h270-k-no",
+        "timezone": "Asia/Jakarta",
+        "title": "Völks Coffee | Specialty Coffee",
+        "user_reviews": [
+            {
+                "Description": "They have a nice variety of cakes. The place itself isn’t too big, and the AC doesn’t really reach some areas so it's kinda hot. Hopefully they can improve pest control, since I noticed a few flies indoors.\n\nOne of the best cheesecakes in town, creamy, soft, and melts in your mouth. The cookies were also delicious, soft and gooey.\n\nLoved the presentation of the Nutellatte it looked really cute, but the flavor didn’t quite stand out. I actually preferred the Tropicale Black it’s an Americano with yuzu, if I’m not mistaken. Refreshing and more unique.\nI’d probably come back again for their cakes.",
+                "Images": [
+                    "https://lh3.googleusercontent.com/grass-cs/ANxoTn2glOh4Ufxt46cVx8cw4lkeIGTaAGNMDTxxigR4Jw-fyEUehA4IUtPeq6IEIELCXm65ZNB8-QZoQ6cf8Fef-9wbRQQxOWYUeHgJpqNqHFH21FqBxXA4so8g_TkpE5j_IrJXRWZCdQG33Xia=k-no",
+                    "https://lh3.googleusercontent.com/grass-cs/ANxoTn1wa0pcHYaw2OOzUZh4czY6AqHeMA3NqnnrFCHjmZSzcAmbTFPEm-JPovokuWW1rS-D26aiZVrIGDFrvIT9gokh6s41hXudI5IhCXhf9wjiZV-QGA7SFZ5nNIPHlUjPb_6fAmdQissh-iCq=k-no",
+                    "https://lh3.googleusercontent.com/grass-cs/ANxoTn2rdKU1sPzTW2AVU-t_OXkMs6qtAve0SpzmqR6WXYsAQvzRTAE_cfM4za_p73Uo_iX_bynqKRZrIDgzEnBUBg9BTM_YuQ0sN1famKjW3EyPYqZPcXnB5Mv79XvRDFtSP64IW3yqtEZ9FT5x=k-no",
+                    "https://lh3.googleusercontent.com/grass-cs/ANxoTn0V5EPZbZ5ZL6__X1wCofbrSSB2rKynIVLJqGLQ05gshUjG8tdM8vDDXrYz0PRp0mO6UHoLzzHzCIC7KLGlNFPpbkUy0pGZb19mLdDqwLkG-cXGy-UTK3RL-KbKU73hfMaXZTFuvISxfJLO=k-no",
+                    "https://lh3.googleusercontent.com/grass-cs/ANxoTn2ES6haAHM9GDTvhyjFfJsjA0S0w3Qm_arqtsbUkTyitDr_BRXXxPLDIA0asLnPCrUQTIe1lM-eWwD_AMll8JmbchlZztIzIcsjEJjRekyUL3RgpIncdG0GxIBLYm1O1E0wbExJYyWWRxI=k-no",
+                    "https://lh3.googleusercontent.com/grass-cs/ANxoTn1liMZHlzUzAd5pbdVEz4h6qDhZ9nT5LEj-93Gv99Rljcy4P2RmYMj00uStW8GkkaSOwI1f78kkKZtUfGe6wSlaTROxM24ljzjzqQiQ8gjgn5aNjU3n4z5NNaR9Yqw4vUgMkw8y7OvLFKA=k-no",
+                    "https://lh3.googleusercontent.com/grass-cs/ANxoTn2FkA94xK0ln_o_b3eEg1r8jJV7Lf658IV7N7lskBSZOAF2vC9WxBlPLwC1QG6AynYTXCZdChlayPjK-ppkvEbKWWYTxRazZ_QKTXvVAS2zeNp8z5Ke6H_-VbSgOdEtk9HNmwSvR5LyDWw=k-no",
+                    "https://lh3.googleusercontent.com/grass-cs/ANxoTn0LZKPbcWp_iY9uL87CO20w32whWtPHj284dzV80mzwhpFAAtottwdo89aIqj0FXDCnsYwFC1rd_4Cta5nRfNPAPgMD4y-FLMhZMWg1mCLYYW2jXL7xo5_g3qKIyXZ6Chb-HQgzdVIqXS-I=k-no",
+                    "https://lh3.googleusercontent.com/grass-cs/ANxoTn05t5xpVMxUL8evQad3LvlKt4dyNpUO3As55gQBu74KQGPfjzF9sFvqclz98ANPykWyET-6oRcwc6N7FxBFvXddBNvx6Z1GISQ0b15RvWDIWKDO3WaTR8wEm-7Q-9gaTfEyr4a8tzgwVoPz=k-no",
+                    "https://lh3.googleusercontent.com/grass-cs/ANxoTn04CtUm-l471d5aUYPxehZls1MiOaCobr_dOykv0nRfng93O9NH114XnvtGpYz5Pm0vYjQP4PVu_PYfYEoXLXuysohs03o1kmH7TlhY5bKZOAXaJMIIpeo3nONY6OPf4HfNE18UhWeFG361=k-no"
+                ],
+                "Name": "Misi Liliana",
+                "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjXPpJjH72L4BKoWhbE2cywixIWvr4K2NSP6zb_bAoo_ldKUPkf9=s120-c-rp-mo-ba12-br100",
+                "Rating": 4,
+                "When": "8 months ago",
+                "author_url": "https://www.google.com/maps/contrib/109700545985172816842/reviews?hl=en-GB",
+                "language": "en",
+                "posted_at_unix_micros": 1760863253902855,
+                "published_at": "2025-10-19T08:40:53.902855Z",
+                "rating_float": 4,
+                "rating_scale": 5,
+                "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25kbldWRXlRV1ZFZVZKaVNVNVhla3RWTFRoS2IzYxAB",
+                "source": "Google",
+                "text_original": "They have a nice variety of cakes. The place itself isn’t too big, and the AC doesn’t really reach some areas so it's kinda hot. Hopefully they can improve pest control, since I noticed a few flies indoors.\n\nOne of the best cheesecakes in town, creamy, soft, and melts in your mouth. The cookies were also delicious, soft and gooey.\n\nLoved the presentation of the Nutellatte it looked really cute, but the flavor didn’t quite stand out. I actually preferred the Tropicale Black it’s an Americano with yuzu, if I’m not mistaken. Refreshing and more unique.\nI’d probably come back again for their cakes.",
+                "text_translated": "",
+                "translated_lang": "",
+                "updated_at_unix_micros": 1760863503241122
+            },
+            {
+                "Description": "Völks Coffee | Specialty Coffee... Wow! You can tell the moment you walk in that this place has something special to offer. The open, slightly industrial vibe gives it a really cool atmosphere, and everything feels intentional.\n\nThen come the rich, decadent cheesecakes and coffees… and that’s where they really shine. I can now officially say I had the best Mont Blanc coffee of my life here. It was that good. Smooth, rich, indulgent, and unforgettable.\n\nIf you love specialty coffee and desserts that actually live up to the hype, this place is an easy recommendation.\n\nFollow The Adventure: @iamjordanrvr",
+                "Images": [
+                    "https://lh3.googleusercontent.com/grass-cs/ANxoTn0gNccMj-P13v9iIXwBLj0LOBxqnTO81jBBXVXa-hJN1FxzT5T7ijjoDQB8WafNW3XjRQEKRVJm7aGdBxx6JLC4qIxcQVNB9ZPgk9mGQteGGoH6SdLwAseRuUlQ0s9PDCsyP_l4ImOSfyP9=k-no",
+                    "https://lh3.googleusercontent.com/grass-cs/ANxoTn0AoQB4R2dh_H-G2fVgfpHMnA0d_p7BR_IhLni-mJZWRGkQ2MvOkv6F5nQQtgkloqIT3meFq_-OzFMpf0HXmIfqrYJydOtYGc4NbknuGV_scQnh0JgKTbnCn5yiSzNsosVfB541SNaLzCI=k-no",
+                    "https://lh3.googleusercontent.com/grass-cs/ANxoTn3a4MdzCNQlj7F_UrorRWoStObo00yzbpE7GIYiWHH56edt3pQq3M-9nPMjiOFDvOmCZgYFHhEMlAbGZzveocK9qpT7OIJ5yQF7XWCzX9178lfw1PpFXaglAjaCUwOAy1JxVooesWQD7wQ=k-no",
+                    "https://lh3.googleusercontent.com/grass-cs/ANxoTn3dfptojZ2TztY2PDiG1HAI7cTKcm2jGtMmCMqbWqKiA6cYIcu13aybn0jxL3C-gVusyax_GE0CzTHQ9CCJzSqePBgbK0bZIb-Tbxd2qUss8aB8BGu-RtYVTuQdLuZp-XlNCk16NY1x43Iu=k-no",
+                    "https://lh3.googleusercontent.com/grass-cs/ANxoTn14alIQpJBQ8-0gEtYT2QLRmvD7xHldzjOc32RU3k1xmC1MTTS2PVTt9h5Jq-15kpJqkC-rFvEB6A_QPNfNQRfYtWZTAsjWziJ9TucEjttN9Pjje67m5XNgggA8LVdXP0GrKC3BWIPq7UYd=k-no",
+                    "https://lh3.googleusercontent.com/grass-cs/ANxoTn3u0hXU6iR8fmy1dQ9HhpyPZDRg82Ps68zrK5tMzCT7GRapik_Fpx7NeafnGmtn0CEQnP49503LUo2WsII_l7FMImeKEk1p4Nwk2KO08IAxy8l68OLCGUO-xgDRjsxPBFXD2JnelKauL_od=k-no"
+                ],
+                "Name": "Jordan Churder",
+                "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjXX2XqXUXGze-zSt3Q5pev_08cqVjsjkxbSnY6AmxGBUbsipcHc=s120-c-rp-mo-ba12-br100",
+                "Rating": 5,
+                "When": "Edited a month ago",
+                "author_url": "https://www.google.com/maps/contrib/114897912005193267726/reviews?hl=en-GB",
+                "language": "en",
+                "posted_at_unix_micros": 1775448744665275,
+                "published_at": "2026-04-06T04:12:24.665275Z",
+                "rating_float": 5,
+                "rating_scale": 5,
+                "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xsRVZITnFOV016ZFVaM2FXb3pkM1I2VWxGT01IYxAB",
+                "source": "Google",
+                "text_original": "Völks Coffee | Specialty Coffee... Wow! You can tell the moment you walk in that this place has something special to offer. The open, slightly industrial vibe gives it a really cool atmosphere, and everything feels intentional.\n\nThen come the rich, decadent cheesecakes and coffees… and that’s where they really shine. I can now officially say I had the best Mont Blanc coffee of my life here. It was that good. Smooth, rich, indulgent, and unforgettable.\n\nIf you love specialty coffee and desserts that actually live up to the hype, this place is an easy recommendation.\n\nFollow The Adventure: @iamjordanrvr",
+                "text_translated": "",
+                "translated_lang": "",
+                "updated_at_unix_micros": 1779330234733789
+            },
+            {
+                "Description": "Their cakes were awesome. QUEUE was crazy long. Coffees were mid. However the place & space were SO SMALL i could not even walk. The distance within each table is too close...... couldn't walk, couln't talk with your friends due to the loud noises everywhere, don't even think about wfc, you can't :) the table size were too small to open our laptops, where should we put our food and drinks? yall should learn interior designing smh😭 Vibes were meh. The wifi also couln't reach every part of the room. I somehow don't get the hype of this place",
+                "Images": [
+                    "https://lh3.googleusercontent.com/grass-cs/ANxoTn2cMi_T-pLOqWT-dtgEk2QRBv9vxUxh5yS5Bi_3WHGPpDMIq99frxrIxBISxfTPvx0xb30dxXGWvlgbImk4SKtJqUjti3k2bbcPM_hQ6n1vc68lwjfH6Ej5nJn3rHkU-0gEoy-f3v2tCRjX=k-no"
+                ],
+                "Name": "Angelica Putri",
+                "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjWku5N1-_JtP63AZdPH7IWdtsv6fQIxYT0D_dpNcGLVwUG7aIQx=s120-c-rp-mo-ba12-br100",
+                "Rating": 3,
+                "When": "2 months ago",
+                "author_url": "https://www.google.com/maps/contrib/117432896244666127868/reviews?hl=en-GB",
+                "language": "en",
+                "posted_at_unix_micros": 1777171893295413,
+                "published_at": "2026-04-26T02:51:33.295413Z",
+                "rating_float": 3,
+                "rating_scale": 5,
+                "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21wUU4wRjBlbW8yZEdGSk1XUmZZVVExVkVWbFVWRRAB",
+                "source": "Google",
+                "text_original": "Their cakes were awesome. QUEUE was crazy long. Coffees were mid. However the place & space were SO SMALL i could not even walk. The distance within each table is too close...... couldn't walk, couln't talk with your friends due to the loud noises everywhere, don't even think about wfc, you can't :) the table size were too small to open our laptops, where should we put our food and drinks? yall should learn interior designing smh😭 Vibes were meh. The wifi also couln't reach every part of the room. I somehow don't get the hype of this place",
+                "text_translated": "",
+                "translated_lang": "",
+                "updated_at_unix_micros": 1777171893295413
+            },
+            {
+                "Description": "sangat menikmati konsep baru Volks di sini. banyak kemajuan dari hospitality serta variant menu (dessert and beverages).\n\nkinda sad for the main course they are not offering lot of options like before, for the burger really good and definitely will go back for this. but if you looking for rice, the options is not a lot. advice for the rice’s menu, please put some option for the sauce (ex: sambal) so it can ehnanced the flavor. it can be option if someone doesn’t like tangy sensation.",
+                "Images": [
+                    "https://lh3.googleusercontent.com/grass-cs/ANxoTn0reVLPq0eXkCcONj8DgIKIxHSzQqPmIXhDIOVGpqfHTaRULHDHLC5_gWZ5ww1qi6FgcPZakcoMj-oxmHFLvTrYjrk4HnGAGqhQjHvkTgnk_3SF5RWWQ-QKwbYDc7ogyBY1KFEgZia2QTI=k-no"
+                ],
+                "Name": "beabadoobee",
+                "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocL0znuswup8G8GXI8KZQ8dzQt4L5ibtoID6PCvpCkQQiEmoHg=s120-c-rp-mo-br100",
+                "Rating": 4,
+                "When": "a month ago",
+                "author_url": "https://www.google.com/maps/contrib/106872915856119610330/reviews?hl=en-GB",
+                "language": "en",
+                "posted_at_unix_micros": 1779709814389589,
+                "published_at": "2026-05-25T11:50:14.389589Z",
+                "rating_float": 4,
+                "rating_scale": 5,
+                "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2poMFYydzNVbXBJVDJKMk5VSnhSVlI2UTBWdVNFRRAB",
+                "source": "Google",
+                "text_original": "sangat menikmati konsep baru Volks di sini. banyak kemajuan dari hospitality serta variant menu (dessert and beverages).\n\nkinda sad for the main course they are not offering lot of options like before, for the burger really good and definitely will go back for this. but if you looking for rice, the options is not a lot. advice for the rice’s menu, please put some option for the sauce (ex: sambal) so it can ehnanced the flavor. it can be option if someone doesn’t like tangy sensation.",
+                "text_translated": "",
+                "translated_lang": "",
+                "updated_at_unix_micros": 1779709814389589
+            },
+            {
+                "Description": "Prob the best comeback and rebranding, can’t wait for the other crafted drinks and best flow after the trial is over, glad to be back at volks❤️ man the mont blanc HITS",
+                "Images": [
+                    "https://lh3.googleusercontent.com/grass-cs/ANxoTn3cdKOOYBwfz2AytXqfme8K_5yvs8Y7IHjttQuu0SlU1y3wOkopDdsjs3mgnxusTPgE75MM1Q8UUieQHYdf74b29zd2Op_j3WNw9r6SjEF1V--Eb4I9Lec3LznKzak6ICXk-jWVmsMc_fuS=k-no",
+                    "https://lh3.googleusercontent.com/grass-cs/ANxoTn16ApU3Sr0FeYR0rFLGy5iDqN0VVtsF_glchfSXXYPze9ZY9KTLdh9fkVjUOfKJkg5DfpTK96ub8tXAhKJ5gNVeSfNBC6ccHCxSvK0mWKjrjV_nGD_WxTbeJ7quHFe3m4U40wr46W4gEWY=k-no"
+                ],
+                "Name": "Fatma Nuriawan",
+                "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocL8RWxAIak9fNioIvndPDGAReGBH4qR-zrM_OI7ePoejkgHOw=s120-c-rp-mo-br100",
+                "Rating": 5,
+                "When": "2 months ago",
+                "author_url": "https://www.google.com/maps/contrib/118123182106686836410/reviews?hl=en-GB",
+                "language": "en",
+                "posted_at_unix_micros": 1777216292688308,
+                "published_at": "2026-04-26T15:11:32.688308Z",
+                "rating_float": 5,
+                "rating_scale": 5,
+                "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2treVFWRmlUVlUwUjBOMFpqUmlXa3haY0VFNVVIYxAB",
+                "source": "Google",
+                "text_original": "Prob the best comeback and rebranding, can’t wait for the other crafted drinks and best flow after the trial is over, glad to be back at volks❤️ man the mont blanc HITS",
+                "text_translated": "",
+                "translated_lang": "",
+                "updated_at_unix_micros": 1777216292688308
+            },
+            {
+                "Description": "Very cozy place, very good cake specially the pistacio cake, good cold brew coffee and white",
+                "Images": [
+                    "https://lh3.googleusercontent.com/grass-cs/ANxoTn0ty7MH2VYB8WWT3uMXr-Gkr7CKEL0Syt3pXj-bIfN2-pl8LE2e2Zjwtc44MBNd4-5yzEzpvA7oYDaL3HRhGDEe_emnzT1rgFfNg8xNPArFsEkciuqgpYjEQGXevTDY-sLmfw0W8-Z_cTdN=k-no",
+                    "https://lh3.googleusercontent.com/grass-cs/ANxoTn1F6Y6W9wF1YIlzk4vUL0YyWJ1osA4UiZ-OBWE5SL4ClKs83xY3_ojp-paWCUCyEfT_5nRX58q2CvR25sFAuUGjzmCP2qakxQwsLKDulb0iOJre4VVGiPjE4HpnQ1_QE5cC6q8by4qiXqQB=k-no",
+                    "https://lh3.googleusercontent.com/grass-cs/ANxoTn0dP-VIqC9y25D111EDI7xDefY7msFtkn-I51jFHCJYCmIlHfkl_o9enfe3RSAEtH1aA4RZjt0m5heTfpP8fp5U6TiC6-TBETb7spZYm-lsRi1MduDkjJ39pOy4Jn3Ky0SfP4vUUiDr86mS=k-no",
+                    "https://lh3.googleusercontent.com/grass-cs/ANxoTn3knlvmbFbJNpmPR9ZrTQOU_dtcJu11_kGh78fDOBMZKGl--fvreiPYCBkuDTbitcxMykJHccmMImUo9iYbxXuEurs57fCNHJAwfaqtviyMLy63KdxtsvB6N5hoQfL7u9lQ0e9AQr3UsXLr=k-no",
+                    "https://lh3.googleusercontent.com/grass-cs/ANxoTn3WrUUv0gD91ds9P3uV2OSSZYEG49nHrBQp6VY1sKwmriajtHtMRlCX9mUy3hCwd_w1C6q4WpFibz84cMZTTrCcq6KShra0zUDz0LsI-18DxJEvMd1-MpKUq1ZRNZ-uKuUNk1O4TW5TLoRS=k-no",
+                    "https://lh3.googleusercontent.com/grass-cs/ANxoTn3Cfut0LvMdRdB1rSuGT5_hdcp8FQ-7yfmGKruJzk_oYZweammCtxeKfTGJLdO9DR-OWSvE_gAYrEsYv_ak8KK0RrMpiR2ecVuRDGyvnzoWPsreubJY0Wv_xee7-nJz4F2rzw3tSrJoufvK=k-no"
+                ],
+                "Name": "Nicko Tamarind",
+                "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocI6Io_mnkn77tTq2Tz9qphNfGvD_3a_3G4Fpscx13_zJJesvg=s120-c-rp-mo-ba12-br100",
+                "Rating": 5,
+                "When": "3 months ago",
+                "author_url": "https://www.google.com/maps/contrib/113244738720238448629/reviews?hl=en-GB",
+                "language": "en",
+                "posted_at_unix_micros": 1775011697346731,
+                "published_at": "2026-04-01T02:48:17.346731Z",
+                "rating_float": 5,
+                "rating_scale": 5,
+                "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xJeWJHdHRia3RQU20xMGVEWXhVV3RVUlVRdFNsRRAB",
+                "source": "Google",
+                "text_original": "Very cozy place, very good cake specially the pistacio cake, good cold brew coffee and white",
+                "text_translated": "",
+                "translated_lang": "",
+                "updated_at_unix_micros": 1775011697346731
+            },
+            {
+                "Description": "Solid place for coffee and pastry,\nstill the best in Surabaya.",
+                "Images": [
+                    "https://lh3.googleusercontent.com/grass-cs/ANxoTn3w2cZoWpix66mnzu3uG0G6VK3LkvZURjnMdWdreN3gSG9gUQjkh-cpE_PwDZDm_hVAsOXCanPZxxBYjKTtQORZfihlrw0HifdHYweciUKwipB20rCwSGQOGqi8R7VdlRDUVKxWUTlLgbo=k-no",
+                    "https://lh3.googleusercontent.com/grass-cs/ANxoTn3gy-EayFo6CGLnMI1WfqY4X76OsrrVx5Cgne6nW_XKiXuidSvIlclWWiK2OXvlfcV1cNJAffD7i8zP0XjysvtQtZiqM3yf6m4rHCkUnDDralGFemotSSPQcOxd3X850s2YJ-j8TBiI2R-7=k-no",
+                    "https://lh3.googleusercontent.com/grass-cs/ANxoTn1gnXNfBygmVfJpZXYwGIHTXxN0WkooNTlYwLfi9iEzlrxi97gAytuQYI7BBbJ7QcuLF0rx5OSEzO3j1BL3LRsCwageMSbe9ztqi-OQh4A3Nbn_mz7O46VjHPI_QaXkj0Yodf7n1Nevcpc=k-no",
+                    "https://lh3.googleusercontent.com/grass-cs/ANxoTn3gAUiRf7wAkt_FJETJdCuxKfHeq5n62NM6u98XFwBCwMf4dHcnURZJ5hlID3okapUC-fnjtQTzqTH6k1MWGxHhZvsBhTpCsE5CBAB2B31CGmVVH0j7sN0jad3svg-BB15z90Ans2ZqJz4=k-no"
+                ],
+                "Name": "Ferdinand Joseph",
+                "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjW7AfXafNQd_OywmPozP1wUqu2KJcwtGGipKg2tmm7SBPMu1IiK=s120-c-rp-mo-br100",
+                "Rating": 5,
+                "When": "a month ago",
+                "author_url": "https://www.google.com/maps/contrib/115765781399207701125/reviews?hl=en-GB",
+                "language": "en",
+                "posted_at_unix_micros": 1780213508841606,
+                "published_at": "2026-05-31T07:45:08.841606Z",
+                "rating_float": 5,
+                "rating_scale": 5,
+                "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21sbmMwNXNRbDlIVVZGSGIyUmZVMnB4TFVGaGVHYxAB",
+                "source": "Google",
+                "text_original": "Solid place for coffee and pastry,\nstill the best in Surabaya.",
+                "text_translated": "",
+                "translated_lang": "",
+                "updated_at_unix_micros": 1780213508841606
+            },
+            {
+                "Description": "The location is easy to reach, and the atmosphere is calm and cozy. They offer unique coffee variations\nI tried the Americano Rosetti, and it was very refreshing. The Wi-Fi is fast, and power outlets are easily accessible.\n\nOverall, a great experience. I haven’t tried the desserts yet, but they look tempting!",
+                "Images": [
+                    "https://lh3.googleusercontent.com/grass-cs/ANxoTn31mBMFJLFL-iRw6yIVMckiAAG_uDlM_prM7QArGJOoBkUTxhswyBBG_m0Ar5MYrxPGagErhJO3RNiOSnvcyE0Wg2p4sflClgszgOROKIBAXNreXXspS4kqOMIYMw_dcaIIJPcMW3w02bqp=k-no",
+                    "https://lh3.googleusercontent.com/grass-cs/ANxoTn1pHkGujXxZ4ApAtuvolaQ_CfMPPpQt_1VM4JD6i1uIQI1S3unlygKSTbzeer06t7tAs22NhMSKy2XG2C5CKpp3YCXDSyzEz9FakeC_MK0hnr98mG6dCmuEEP2ptqRDXnxAYfIwfA9NvQRT=k-no",
+                    "https://lh3.googleusercontent.com/grass-cs/ANxoTn1hBMJjHmbIGC1mvcEIRryQStcG3wa2bPsP12NzzcvR8MM2GsfkM4DqiFermIWJVnBPIdpMC9FFGWzDoPlxsdNEH07HWqVfput0zyFiFdfUbtmQR08ClqiQLE3Q29Jat9oRl5BklHyLNkM=k-no"
+                ],
+                "Name": "Ayub Putra",
+                "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjXsanPTZUa_54gfcnw0VfiIiJ8LsEaw5T-fvtHuQA_ELRKgZ7QM=s120-c-rp-mo-ba12-br100",
+                "Rating": 5,
+                "When": "9 months ago",
+                "author_url": "https://www.google.com/maps/contrib/102021618532517080260/reviews?hl=en-GB",
+                "language": "en",
+                "posted_at_unix_micros": 1759101722601649,
+                "published_at": "2025-09-28T23:22:02.601649Z",
+                "rating_float": 5,
+                "rating_scale": 5,
+                "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xNd1VIZHllRVZtUTBGek1uQmxVbGRVT0ZsTk4xRRAB",
+                "source": "Google",
+                "text_original": "The location is easy to reach, and the atmosphere is calm and cozy. They offer unique coffee variations\nI tried the Americano Rosetti, and it was very refreshing. The Wi-Fi is fast, and power outlets are easily accessible.\n\nOverall, a great experience. I haven’t tried the desserts yet, but they look tempting!",
+                "text_translated": "",
+                "translated_lang": "",
+                "updated_at_unix_micros": 1759101722601649
+            }
+        ],
+        "user_reviews_extended": null,
+        "website": ""
+    }
+]

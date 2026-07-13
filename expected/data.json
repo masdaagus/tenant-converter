@@ -1,0 +1,35 @@
+{
+  "categories": [
+    { "id": "food", "name": "Food" },
+    { "id": "drinks", "name": "Drinks" },
+    { "id": "coffee-dessert", "name": "Coffee & Dessert" }
+  ],
+  "products": [
+    { "id": "spicy-vegetable-biryani", "categoryId": "food", "name": "Spicy Vegetable Biryani", "price": "Rp.48.000", "description": "Nasi basmati hangat dengan rempah tajam dan sayur pasar.", "ingredients": ["Basmati", "saffron", "mixed vegetables", "whole spices"], "assetId": "product-biryani" },
+    { "id": "stuffed-cheese-bell-peppers", "categoryId": "food", "name": "Stuffed Cheese Bell Peppers", "price": "Rp.42.000", "description": "Paprika panggang isi nasi, kacang hitam, dan lelehan keju.", "ingredients": ["Bell pepper", "rice", "black beans", "tomato", "cheese"], "assetId": "product-bell-peppers" },
+    { "id": "paneer-butter-masala", "categoryId": "food", "name": "Paneer Butter Masala", "price": "Rp.52.000", "description": "Paneer lembut dalam saus tomat butter yang creamy.", "ingredients": ["Paneer", "tomato puree", "butter", "cream"], "assetId": "product-paneer" },
+    { "id": "stuffed-mushrooms", "categoryId": "food", "name": "Stuffed Mushrooms", "price": "Rp.64.000", "description": "Jamur panggang gurih dengan isian keju dan bawang putih.", "ingredients": ["Mushroom", "garlic", "cream cheese", "parmesan"], "assetId": "product-mushrooms" },
+    { "id": "thai-green-curry", "categoryId": "food", "name": "Thai Green Curry", "price": "Rp.58.000", "description": "Kari hijau santan dengan sayur renyah dan tofu.", "ingredients": ["Coconut milk", "green curry", "tofu", "vegetables"], "assetId": "product-thai-curry" },
+    { "id": "vegetable-cheese-lasagna", "categoryId": "food", "name": "Vegetable Cheese Lasagna", "price": "Rp.55.000", "description": "Lasagna sayur berlapis ricotta, bayam, dan saus tomat.", "ingredients": ["Pasta sheet", "tomato sauce", "ricotta", "spinach"], "assetId": "product-lasagna" },
+    { "id": "eggplant-parmesan-bake", "categoryId": "food", "name": "Eggplant Parmesan Bake", "price": "Rp.46.000", "description": "Terong renyah panggang dengan marinara dan mozzarella.", "ingredients": ["Eggplant", "marinara", "mozzarella", "basil"], "assetId": "product-eggplant" },
+    { "id": "pesto-gnocchi", "categoryId": "food", "name": "Pesto Gnocchi", "price": "Rp.57.000", "description": "Gnocchi kentang lembut dengan pesto basil dan parmesan.", "ingredients": ["Potato gnocchi", "basil pesto", "parmesan"], "assetId": "product-gnocchi" },
+    { "id": "chickpea-masala-bowl", "categoryId": "food", "name": "Chickpea Masala Bowl", "price": "Rp.49.000", "description": "Bowl hangat chickpea masala dengan nasi dan acar bawang.", "ingredients": ["Chickpea", "tomato", "ginger", "Indian spices"], "assetId": "product-chickpea" },
+    { "id": "stuffed-zucchini-boats", "categoryId": "food", "name": "Stuffed Zucchini Boats", "price": "Rp.47.000", "description": "Zucchini isi quinoa, tomat, feta, dan herbs segar.", "ingredients": ["Zucchini", "quinoa", "tomato", "feta"], "assetId": "product-zucchini" },
+    { "id": "citrus-basil-sparkler", "categoryId": "drinks", "name": "Citrus Basil Sparkler", "price": "Rp.32.000", "description": "Sparkling citrus segar dengan aroma basil.", "ingredients": ["Orange", "lemon", "basil", "soda"], "assetId": "hero-01" },
+    { "id": "cold-ginger-lime", "categoryId": "drinks", "name": "Cold Ginger Lime", "price": "Rp.30.000", "description": "Jahe dingin pedas-manis dengan lime dan es batu.", "ingredients": ["Ginger", "lime", "cane sugar", "crushed ice"], "assetId": "hero-02" },
+    { "id": "berry-garden-cooler", "categoryId": "drinks", "name": "Berry Garden Cooler", "price": "Rp.36.000", "description": "Berry, mint, dan tonic untuk sore yang pelan.", "ingredients": ["Strawberry", "raspberry", "mint", "tonic"], "assetId": "hero-03" },
+    { "id": "smoked-peach-tea", "categoryId": "drinks", "name": "Smoked Peach Tea", "price": "Rp.34.000", "description": "Black tea peach dengan sentuhan rosemary smoke.", "ingredients": ["Black tea", "peach", "rosemary"], "assetId": "gallery-01" },
+    { "id": "house-espresso", "categoryId": "coffee-dessert", "name": "House Espresso", "price": "Rp.28.000", "description": "Espresso pekat dengan crema tebal dan finish cocoa.", "ingredients": ["Dark roast", "cocoa", "tight crema"], "assetId": "menu-category-dessert" },
+    { "id": "cardamom-latte", "categoryId": "coffee-dessert", "name": "Cardamom Latte", "price": "Rp.36.000", "description": "Latte creamy dengan cardamom syrup buatan rumah.", "ingredients": ["Espresso", "milk", "cardamom"], "assetId": "review-savannah" },
+    { "id": "burnt-caramel-cappuccino", "categoryId": "coffee-dessert", "name": "Burnt Caramel Cappuccino", "price": "Rp.36.000", "description": "Cappuccino lembut dengan karamel gosong asin.", "ingredients": ["Espresso", "foam", "salted caramel"], "assetId": "review-cameron" },
+    { "id": "iced-palm-sugar-coffee", "categoryId": "coffee-dessert", "name": "Iced Palm Sugar Coffee", "price": "Rp.34.000", "description": "Kopi susu dingin dengan gula aren dan espresso bold.", "ingredients": ["Espresso", "milk", "palm sugar"], "assetId": "review-brooklyn" },
+    { "id": "chocolate-torte", "categoryId": "coffee-dessert", "name": "Chocolate Torte", "price": "Rp.44.000", "description": "Torte dark chocolate padat dengan cream tipis.", "ingredients": ["Dark chocolate", "almond crumb", "cream"], "assetId": "review-ralph" }
+  ],
+  "reviews": [
+    { "id": "savannah-nguyen", "title": "Every dish was bursting with flavor", "text": "I’ve been to many restaurants, but this place truly stands out. The food was absolutely mouthwatering, every dish was flavorful and beautifully presented.", "name": "Savannah Nguyen", "assetId": "review-savannah" },
+    { "id": "cameron-williamson", "title": "Dining that goes far beyond the ordinary", "text": "From the moment we walked in, we felt the warm, inviting atmosphere. The restaurant is cozy, yet stylish, and perfect for both casual and formal occasions.", "name": "Cameron Williamson", "assetId": "review-cameron" },
+    { "id": "brooklyn-simmons", "title": "Every meal was an experience", "text": "This restaurant is a real gem! The moment we walked in, we were greeted with a friendly smile, and the atmosphere was just perfect relaxed yet elegant.", "name": "Brooklyn Simmons", "assetId": "review-brooklyn" },
+    { "id": "cody-fisher", "title": "Truly one of the best dining experiences I’ve had!", "text": "A place that combines great food with an inviting ambiance. The dishes were absolutely delicious, with flavors that were both bold and comforting.", "name": "Cody Fisher", "assetId": "review-cody" },
+    { "id": "ralph-edwards", "title": "Unforgettable flavors, exceptional service", "text": "The staff was friendly, attentive, and made us feel right at home. I highly recommend this place for anyone looking for a truly delightful dining experience!", "name": "Ralph Edwards", "assetId": "review-ralph" }
+  ]
+}
