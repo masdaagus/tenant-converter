@@ -41,6 +41,13 @@ Examples of direct mappings:
 | `address` / `complete_address` | `config.contact.address` |
 | `phone` | `config.contact.phone`, normalized `config.contact.whatsapp` |
 | `link` | `config.contact.mapsUrl` |
+| `cid` | `config.cid` |
+| `place_id` | `config.placeId` |
+| `thumbnail` | `config.thumbnail` (normalized), also `assets.json` |
+| `latitude` / `longitude` | `config.latitude` / `config.longitude` (float or null) |
+| `complete_address.city` | `config.city` |
+| `review_rating` | `config.reviewRating` (float or null) |
+| `website` | `config.website` |
 | `user_reviews[]` | `data.json.reviews[]` |
 | `images[]`, `thumbnail` | `assets.json.assets[]` |
 | enabled `about[].options[]` | homepage features grounded in real facilities |

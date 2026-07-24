@@ -1,0 +1,476 @@
+[
+  {
+    "id": "americano-35225525",
+    "name": "americano",
+    "category": "coffee",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/americano-35225525.webp"
+  },
+  {
+    "id": "americano-5665246",
+    "name": "americano",
+    "category": "coffee",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/americano-5665246.webp"
+  },
+  {
+    "id": "brown-sugar-38028988",
+    "name": "brown-sugar",
+    "category": "coffee",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/brown-sugar-38028988.webp"
+  },
+  {
+    "id": "cafe-mocha-11512980",
+    "name": "cafe-mocha",
+    "category": "coffee",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/cafe-mocha-11512980.webp"
+  },
+  {
+    "id": "cafe-mocha-14704656",
+    "name": "cafe-mocha",
+    "category": "coffee",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/cafe-mocha-14704656.webp"
+  },
+  {
+    "id": "caffe-latte-12540692",
+    "name": "caffe-latte",
+    "category": "coffee",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/caffe-latte-12540692.webp"
+  },
+  {
+    "id": "caffe-latte-28496565",
+    "name": "caffe-latte",
+    "category": "coffee",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/caffe-latte-28496565.webp"
+  },
+  {
+    "id": "caffe-latte-544113",
+    "name": "caffe-latte",
+    "category": "coffee",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/caffe-latte-544113.webp"
+  },
+  {
+    "id": "cappuccino-28496565",
+    "name": "cappuccino",
+    "category": "coffee",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/cappuccino-28496565.webp"
+  },
+  {
+    "id": "cappuccino-36851643",
+    "name": "cappuccino",
+    "category": "coffee",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/cappuccino-36851643.webp"
+  },
+  {
+    "id": "cappuccino-544113",
+    "name": "cappuccino",
+    "category": "coffee",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/cappuccino-544113.webp"
+  },
+  {
+    "id": "caramel-machiato-16284352",
+    "name": "caramel-machiato",
+    "category": "coffee",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/caramel-machiato-16284352.webp"
+  },
+  {
+    "id": "caramel-machiato-544113",
+    "name": "caramel-machiato",
+    "category": "coffee",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/caramel-machiato-544113.webp"
+  },
+  {
+    "id": "espresso-33856911",
+    "name": "espresso",
+    "category": "coffee",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/espresso-33856911.webp"
+  },
+  {
+    "id": "hazelnut-latte-2074122",
+    "name": "hazelnut-latte",
+    "category": "coffee",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/hazelnut-latte-2074122.webp"
+  },
+  {
+    "id": "hazelnut-latte-9195016",
+    "name": "hazelnut-latte",
+    "category": "coffee",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/hazelnut-latte-9195016.webp"
+  },
+  {
+    "id": "long-black-9294280",
+    "name": "long-black",
+    "category": "coffee",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/long-black-9294280.webp"
+  },
+  {
+    "id": "indomie-goreng-2",
+    "name": "indomie-goreng",
+    "category": "food",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/indomie-goreng-2.webp"
+  },
+  {
+    "id": "mie-goreng-1",
+    "name": "mie-goreng",
+    "category": "food",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/mie-goreng-1.webp"
+  },
+  {
+    "id": "nasi-goreng-8356148",
+    "name": "nasi-goreng",
+    "category": "food",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/nasi-goreng-8356148.webp"
+  },
+  {
+    "id": "nasi-goreng-8992927",
+    "name": "nasi-goreng",
+    "category": "food",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/nasi-goreng-8992927.webp"
+  },
+  {
+    "id": "rice-bowl-1",
+    "name": "rice-bowl",
+    "category": "food",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/rice-bowl-1.webp"
+  },
+  {
+    "id": "rice-bowl-2",
+    "name": "rice-bowl",
+    "category": "food",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/rice-bowl-2.webp"
+  },
+  {
+    "id": "galery-primary-13183457",
+    "name": "galery-primary",
+    "category": "galery",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/galery-primary-13183457.webp"
+  },
+  {
+    "id": "galery-primary-18297034",
+    "name": "galery-primary",
+    "category": "galery",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/galery-primary-18297034.webp"
+  },
+  {
+    "id": "galery-primary-19596282",
+    "name": "galery-primary",
+    "category": "galery",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/galery-primary-19596282.webp"
+  },
+  {
+    "id": "galery-primary-19680248",
+    "name": "galery-primary",
+    "category": "galery",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/galery-primary-19680248.webp"
+  },
+  {
+    "id": "galery-primary-20285606",
+    "name": "galery-primary",
+    "category": "galery",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/galery-primary-20285606.webp"
+  },
+  {
+    "id": "galery-primary-29036509",
+    "name": "galery-primary",
+    "category": "galery",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/galery-primary-29036509.webp"
+  },
+  {
+    "id": "galery-primary-29616021",
+    "name": "galery-primary",
+    "category": "galery",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/galery-primary-29616021.webp"
+  },
+  {
+    "id": "galery-primary-31499312",
+    "name": "galery-primary",
+    "category": "galery",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/galery-primary-31499312.webp"
+  },
+  {
+    "id": "galery-primary-32416018",
+    "name": "galery-primary",
+    "category": "galery",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/galery-primary-32416018.webp"
+  },
+  {
+    "id": "galery-primary-34158721",
+    "name": "galery-primary",
+    "category": "galery",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/galery-primary-34158721.webp"
+  },
+  {
+    "id": "galery-primary-34368458",
+    "name": "galery-primary",
+    "category": "galery",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/galery-primary-34368458.webp"
+  },
+  {
+    "id": "galery-primary-36489533",
+    "name": "galery-primary",
+    "category": "galery",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/galery-primary-36489533.webp"
+  },
+  {
+    "id": "galery-primary-3952061",
+    "name": "galery-primary",
+    "category": "galery",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/galery-primary-3952061.webp"
+  },
+  {
+    "id": "galery-primary-4123369",
+    "name": "galery-primary",
+    "category": "galery",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/galery-primary-4123369.webp"
+  },
+  {
+    "id": "galery-primary-5699663",
+    "name": "galery-primary",
+    "category": "galery",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/galery-primary-5699663.webp"
+  },
+  {
+    "id": "galery-secondary-1002740",
+    "name": "galery-secondary",
+    "category": "galery",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/galery-secondary-1002740.webp"
+  },
+  {
+    "id": "galery-secondary-11091298",
+    "name": "galery-secondary",
+    "category": "galery",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/galery-secondary-11091298.webp"
+  },
+  {
+    "id": "galery-secondary-14335419",
+    "name": "galery-secondary",
+    "category": "galery",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/galery-secondary-14335419.webp"
+  },
+  {
+    "id": "galery-secondary-15860802",
+    "name": "galery-secondary",
+    "category": "galery",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/galery-secondary-15860802.webp"
+  },
+  {
+    "id": "galery-secondary-18150815",
+    "name": "galery-secondary",
+    "category": "galery",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/galery-secondary-18150815.webp"
+  },
+  {
+    "id": "galery-secondary-18235140",
+    "name": "galery-secondary",
+    "category": "galery",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/galery-secondary-18235140.webp"
+  },
+  {
+    "id": "galery-secondary-19373860",
+    "name": "galery-secondary",
+    "category": "galery",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/galery-secondary-19373860.webp"
+  },
+  {
+    "id": "galery-secondary-2159074",
+    "name": "galery-secondary",
+    "category": "galery",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/galery-secondary-2159074.webp"
+  },
+  {
+    "id": "galery-secondary-30173526",
+    "name": "galery-secondary",
+    "category": "galery",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/galery-secondary-30173526.webp"
+  },
+  {
+    "id": "galery-secondary-30838731",
+    "name": "galery-secondary",
+    "category": "galery",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/galery-secondary-30838731.webp"
+  },
+  {
+    "id": "galery-secondary-31359640",
+    "name": "galery-secondary",
+    "category": "galery",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/galery-secondary-31359640.webp"
+  },
+  {
+    "id": "galery-secondary-32582397",
+    "name": "galery-secondary",
+    "category": "galery",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/galery-secondary-32582397.webp"
+  },
+  {
+    "id": "galery-secondary-34743985",
+    "name": "galery-secondary",
+    "category": "galery",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/galery-secondary-34743985.webp"
+  },
+  {
+    "id": "galery-secondary-35911719",
+    "name": "galery-secondary",
+    "category": "galery",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/galery-secondary-35911719.webp"
+  },
+  {
+    "id": "galery-secondary-38447625",
+    "name": "galery-secondary",
+    "category": "galery",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/galery-secondary-38447625.webp"
+  },
+  {
+    "id": "galery-secondary-38506755",
+    "name": "galery-secondary",
+    "category": "galery",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/galery-secondary-38506755.webp"
+  },
+  {
+    "id": "galery-secondary-5865195",
+    "name": "galery-secondary",
+    "category": "galery",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/galery-secondary-5865195.webp"
+  },
+  {
+    "id": "chocolate-14704654",
+    "name": "chocolate",
+    "category": "non-coffe",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/chocolate-14704654.webp"
+  },
+  {
+    "id": "leci-tea-792613",
+    "name": "leci-tea",
+    "category": "non-coffe",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/leci-tea-792613.webp"
+  },
+  {
+    "id": "lemon-tea-8430446",
+    "name": "lemon-tea",
+    "category": "non-coffe",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/lemon-tea-8430446.webp"
+  },
+  {
+    "id": "lemon-tea-9584965",
+    "name": "lemon-tea",
+    "category": "non-coffe",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/lemon-tea-9584965.webp"
+  },
+  {
+    "id": "macha-latte-18553404",
+    "name": "macha-latte",
+    "category": "non-coffe",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/macha-latte-18553404.webp"
+  },
+  {
+    "id": "macha-latte-34694990",
+    "name": "macha-latte",
+    "category": "non-coffe",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/macha-latte-34694990.webp"
+  },
+  {
+    "id": "majito-37515885",
+    "name": "majito",
+    "category": "non-coffe",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/majito-37515885.webp"
+  },
+  {
+    "id": "majito-37662775",
+    "name": "majito",
+    "category": "non-coffe",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/majito-37662775.webp"
+  },
+  {
+    "id": "red-velvet-34375012",
+    "name": "red-velvet",
+    "category": "non-coffe",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/red-velvet-34375012.webp"
+  },
+  {
+    "id": "red-velvet-5041474",
+    "name": "red-velvet",
+    "category": "non-coffe",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/red-velvet-5041474.webp"
+  },
+  {
+    "id": "squash-38431320",
+    "name": "squash",
+    "category": "non-coffe",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/squash-38431320.webp"
+  },
+  {
+    "id": "taro-19154600",
+    "name": "taro",
+    "category": "non-coffe",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/taro-19154600.webp"
+  },
+  {
+    "id": "dimsum-1",
+    "name": "dimsum",
+    "category": "snacks",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/dimsum-1.webp"
+  },
+  {
+    "id": "dimsum-2",
+    "name": "dimsum",
+    "category": "snacks",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/dimsum-2.webp"
+  },
+  {
+    "id": "french-fries-34318138",
+    "name": "french-fries",
+    "category": "snacks",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/french-fries-34318138.webp"
+  },
+  {
+    "id": "french-fries-36292352",
+    "name": "french-fries",
+    "category": "snacks",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/french-fries-36292352.webp"
+  },
+  {
+    "id": "french-fries-37284045",
+    "name": "french-fries",
+    "category": "snacks",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/french-fries-37284045.webp"
+  },
+  {
+    "id": "mix-platter-16423835",
+    "name": "mix-platter",
+    "category": "snacks",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/mix-platter-16423835.webp"
+  },
+  {
+    "id": "mix-platter-32986493",
+    "name": "mix-platter",
+    "category": "snacks",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/mix-platter-32986493.webp"
+  },
+  {
+    "id": "onion-rings-15801007",
+    "name": "onion-rings",
+    "category": "snacks",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/onion-rings-15801007.webp"
+  },
+  {
+    "id": "onion-rings-29392059",
+    "name": "onion-rings",
+    "category": "snacks",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/onion-rings-29392059.webp"
+  },
+  {
+    "id": "onion-rings-30709506",
+    "name": "onion-rings",
+    "category": "snacks",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/onion-rings-30709506.webp"
+  },
+  {
+    "id": "pastel-goreng-37106474",
+    "name": "pastel-goreng",
+    "category": "snacks",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/pastel-goreng-37106474.webp"
+  },
+  {
+    "id": "tahu-goreng-33356138",
+    "name": "tahu-goreng",
+    "category": "snacks",
+    "url": "https://xsabqeuxmokwcthokfwz.supabase.co/storage/v1/object/public/store-front/tahu-goreng-33356138.webp"
+  }
+]

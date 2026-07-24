@@ -51,6 +51,13 @@ Copy or straightforwardly format these fields without an LLM:
 - `address` or formatted `complete_address` to `config.contact.address`
 - `phone` to `config.contact.phone` and normalized Indonesian WhatsApp number
 - `link` to `config.contact.mapsUrl`
+- `cid` to `config.cid`
+- `place_id` to `config.placeId`
+- `thumbnail` to `config.thumbnail` (normalized) and `assets.json`
+- `latitude` / `longitude` to `config.latitude` / `config.longitude` (float or null)
+- `complete_address.city` to `config.city`
+- `review_rating` to `config.reviewRating` (float or null)
+- `website` to `config.website` (empty string when missing)
 - `user_reviews[]` to `data.json.reviews[]`; preserve reviewer name and review text
 - scraper images and thumbnail to `assets.json`
 

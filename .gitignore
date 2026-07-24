@@ -1,4 +1,5 @@
 .venv/
+.env
 __pycache__/
 *.py[cod]
 .DS_Store
@@ -6,3 +7,4 @@ __pycache__/
 result/
 .pycache/
 .agents/
+.archive/
