@@ -73,8 +73,11 @@ Use the official Python `openai` SDK for generated content. Read credentials and
 ```bash
 OPENAI_API_KEY=
 OPENAI_MODEL=
+IMAGE_MODEL=
 UNSPLASH_ACCESS_KEY=
 ```
+
+`IMAGE_MODEL` is used for vision OCR of scraper images titled `Menu`. When those images exist, products are grounded on the board first; the text model pads to the required category/product quotas. Without menu images, enrichment falls back to review/image-title mining.
 
 Request structured JSON where possible. Validate generated values before assembling output: required strings must be non-empty, prices must obey available bounds, and every referenced ID must exist.
 

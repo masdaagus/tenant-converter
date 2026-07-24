@@ -10,15 +10,29 @@ from converter.assemble import assemble
 from converter.enrich import enrich
 from converter.facts import extract_facts
 from converter.validate import validate
+from tools.extract_menu import image_inputs, normalize_menu
 
 LOGGER = logging.getLogger("tenant-converter")
+
+
+def extract_scraped_menu(facts: dict[str, Any], client: Any | None = None) -> dict[str, Any] | None:
+    urls = facts.get("menu_image_urls") or []
+    if not urls:
+        return None
+    LOGGER.info("Extracting menu from %d menu image(s)", len(urls))
+    try:
+        return normalize_menu(image_inputs(urls), client)
+    except Exception as exc:
+        LOGGER.warning("Menu OCR failed, falling back to evidence mining: %s", exc)
+        return None
 
 
 def convert(record: dict[str, Any], client: Any | None = None) -> dict[str, Any]:
     LOGGER.info("Extracting scraper facts")
     facts = extract_facts(record)
+    menu = extract_scraped_menu(facts, client)
     LOGGER.info("Requesting OpenAI enrichment using configured model")
-    generated = enrich(facts, client)
+    generated = enrich(facts, client=client, menu=menu)
     LOGGER.info("Assembling Kofeo tenant files")
     output = assemble(facts, generated)
     LOGGER.info("Validating generated tenant")

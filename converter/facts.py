@@ -119,6 +119,20 @@ def extract_facts(record: dict[str, Any]) -> dict[str, Any]:
             image_titles.append(name)
 
     facilities = [option["name"] for group in record.get("about", []) if isinstance(group, dict) for option in group.get("options", []) if isinstance(option, dict) and option.get("enabled") and first_text(option.get("name"))]
+    menu_by_identity: dict[str, str] = {}
+    for item in record.get("images", []):
+        if not isinstance(item, dict) or first_text(item.get("title")).casefold() != "menu":
+            continue
+        raw = item.get("image")
+        if not isinstance(raw, str) or not raw.strip().startswith("https://"):
+            continue
+        url = normalize_google_image_url(raw.strip())
+        identity = image_identity(url)
+        existing = menu_by_identity.get(identity)
+        if existing and image_resolution(existing) >= image_resolution(url):
+            continue
+        menu_by_identity[identity] = url
+    menu_image_urls = sorted(menu_by_identity.values(), key=image_resolution, reverse=True)[:4]
     address = first_text(record.get("address"), format_address(complete_address))
     phone = first_text(record.get("phone"))
     return {
@@ -145,4 +159,5 @@ def extract_facts(record: dict[str, Any]) -> dict[str, Any]:
         "reviews": reviews,
         "image_titles": image_titles,
         "product_evidence": product_evidence,
+        "menu_image_urls": menu_image_urls,
     }

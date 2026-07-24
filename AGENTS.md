@@ -95,7 +95,7 @@ from openai import OpenAI
 client = OpenAI()
 ```
 
-Read `OPENAI_API_KEY` and `OPENAI_MODEL` from environment variables. Request structured JSON where supported, then validate output before writing files. Never put API keys in code, fixtures, or generated tenant output.
+Read `OPENAI_API_KEY`, `OPENAI_MODEL`, and `IMAGE_MODEL` from environment variables. `IMAGE_MODEL` powers menu-board vision OCR (`tools/extract_menu.py`) on scraper images titled `Menu`. When OCR succeeds, products must prefer those items and only invent pads to meet quotas; when no menu images exist or OCR fails, fall back to mining reviews and image titles. Request structured JSON where supported, then validate output before writing files. Never put API keys in code, fixtures, or generated tenant output.
 
 ## Verification
 

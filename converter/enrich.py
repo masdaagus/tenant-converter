@@ -67,20 +67,48 @@ def require_openai_config() -> str:
     return os.environ["OPENAI_MODEL"]
 
 
-def enrich(facts: dict[str, Any], client: Any | None = None) -> dict[str, Any]:
+def ocr_product_names(menu: dict[str, Any] | None) -> set[str]:
+    names: set[str] = set()
+    if not isinstance(menu, dict):
+        return names
+    for category in menu.get("categories", []):
+        if not isinstance(category, dict):
+            continue
+        for item in category.get("items", []):
+            if isinstance(item, dict) and isinstance(item.get("name"), str) and item["name"].strip():
+                names.add(item["name"].casefold())
+    return names
+
+
+def enrich(facts: dict[str, Any], client: Any | None = None, menu: dict[str, Any] | None = None) -> dict[str, Any]:
     model = require_openai_config()
     context = {key: facts[key] for key in ("title", "category", "address", "city", "rating", "price_range", "price_range_raw", "facilities", "image_titles", "product_evidence")}
+    if menu is not None:
+        context["scraped_menu"] = menu
+    if menu:
+        product_rules = (
+            "scraped_menu is OCR from the real menu board. Use every scraped menu item first: keep original product names and prices. "
+            "Parse each OCR price into price_value (integer IDR) and Indonesian price display (e.g. Rp25.000). "
+            "Map OCR categories into exactly three useful categories (merge or split if needed). "
+            "If fewer than three categories or fewer than six products per category, pad with invented products grounded in scraped_menu, review evidence, image titles, and business type. "
+            "Do not rename or drop OCR items. OCR item prices may fall outside price_range; keep them as printed. "
+            "Invented pad products must stay within price_range when it is present. "
+        )
+    else:
+        product_rules = (
+            "Mine concrete product names from review evidence and image titles before inventing products. "
+            "Create exactly three useful categories and at least six products in every category. "
+            "When price_range is present every price_value must be within its inclusive bounds. "
+        )
     response = (client or OpenAI(base_url=os.environ.get("OPENAI_BASE_URL") or None)).responses.create(
         model=model,
         instructions=(
-            # "Mine concrete product names from review evidence and image titles before inventing products. "
-            # "Create exactly three useful categories and at least six products in every category. "
-            # "When price_range is present every price_value must be within its inclusive bounds."
             "Create grounded tenant content for a Kofeo storefront. Preserve known facts. "
             "Write every generated human-readable value in English; keep business names, addresses, city names, authentic product names, and Google Maps reviews unchanged. "
+            f"{product_rules}"
             "Never claim services or facilities absent from the context. Return concise natural copy. "
             "The brand description must contain at most 10 whitespace-separated words, and home.hero_title must contain at most four. "
-            "Colors must be #RRGGBB."
+            "Colors must be #RRGGBB. price_value is integer IDR and price is its Indonesian display form."
         ),
         input=json.dumps(context, ensure_ascii=False),
         text={"format": {"type": "json_schema", "name": "tenant_enrichment", "strict": True, "schema": SCHEMA}},
@@ -88,11 +116,11 @@ def enrich(facts: dict[str, Any], client: Any | None = None) -> dict[str, Any]:
     if not response.output_text:
         raise ValueError("OpenAI returned empty enrichment")
     result = json.loads(response.output_text)
-    validate_enrichment(result, facts.get("price_range"))
+    validate_enrichment(result, facts.get("price_range"), ocr_product_names(menu))
     return result
 
 
-def validate_enrichment(value: dict[str, Any], price_range: dict[str, int] | None) -> None:
+def validate_enrichment(value: dict[str, Any], price_range: dict[str, int] | None, ocr_names: set[str] | None = None) -> None:
     if not isinstance(value, dict):
         raise ValueError("OpenAI enrichment must be an object")
     brand = value.get("brand")
@@ -110,12 +138,14 @@ def validate_enrichment(value: dict[str, Any], price_range: dict[str, int] | Non
         raise ValueError("OpenAI enrichment requires at least six products")
     category_names = {item.casefold() for item in categories}
     product_counts = {name: 0 for name in category_names}
+    locked = ocr_names or set()
     for index, product in enumerate(products):
         category = product.get("category", "").casefold() if isinstance(product, dict) else ""
         if category not in category_names:
             raise ValueError(f"OpenAI product {index} references an unknown category")
         product_counts[category] += 1
-        if price_range and not price_range["min"] <= product.get("price_value", -1) <= price_range["max"]:
+        name = product.get("name", "").casefold() if isinstance(product, dict) else ""
+        if price_range and name not in locked and not price_range["min"] <= product.get("price_value", -1) <= price_range["max"]:
             raise ValueError(f"OpenAI product {index} price is outside scraper price_range")
     incomplete = [name for name, count in product_counts.items() if count < 6]
     if incomplete:
