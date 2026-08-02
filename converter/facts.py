@@ -107,10 +107,10 @@ def extract_facts(record: dict[str, Any]) -> dict[str, Any]:
     for item in record.get("user_reviews", []):
         if not isinstance(item, dict):
             continue
-        text = first_text(item.get("Description"), item.get("text_original"))
-        name = first_text(item.get("Name"), "Guest")
+        text = first_text(item.get("description"), item.get("Description"), item.get("text_original"))
+        name = first_text(item.get("name"), item.get("Name"), "Guest")
         if text:
-            reviews.append({"name": name, "text": text, "profile_picture": first_text(item.get("ProfilePicture"))})
+            reviews.append({"name": name, "text": text, "profile_picture": first_text(item.get("profile_picture"), item.get("ProfilePicture"))})
             product_evidence.append(text)
     image_titles = []
     for item in record.get("images", []):
@@ -118,7 +118,8 @@ def extract_facts(record: dict[str, Any]) -> dict[str, Any]:
         if name and name.lower() not in IGNORED_IMAGE_TITLES:
             image_titles.append(name)
 
-    facilities = [option["name"] for group in record.get("about", []) if isinstance(group, dict) for option in group.get("options", []) if isinstance(option, dict) and option.get("enabled") and first_text(option.get("name"))]
+    about = record.get("about") or []
+    facilities = [item.strip() for item in about if isinstance(item, str) and item.strip()] or [option["name"] for group in about if isinstance(group, dict) for option in group.get("options", []) if isinstance(option, dict) and option.get("enabled") and first_text(option.get("name"))]
     menu_by_identity: dict[str, str] = {}
     for item in record.get("images", []):
         if not isinstance(item, dict) or first_text(item.get("title")).casefold() != "menu":

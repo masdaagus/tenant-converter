@@ -19,6 +19,33 @@ def dedupe_key(record: dict[str, Any], source: Path, index: int) -> tuple[str, s
     return "source", f"{source.name}:{index}"
 
 
+def compact_record(record: dict[str, Any]) -> dict[str, Any]:
+    result = {key: value for key, value in record.items() if key != "popular_times"}
+    result["about"] = [
+        name.strip()
+        for group in record.get("about") or []
+        if isinstance(group, dict)
+        for option in group.get("options") or []
+        if isinstance(option, dict) and isinstance(name := option.get("name"), str) and name.strip()
+    ]
+    result["open_hours"] = [
+        {str(day).lower(): "" if not hours or hours == ["Closed"] else ", ".join(map(str, hours))}
+        for day, hours in (record.get("open_hours") or {}).items()
+    ]
+    result["user_reviews"] = [
+        {
+            "name": review.get("Name") or "",
+            "description": review.get("Description") or "",
+            "text_original": review.get("text_original") or "",
+            "profile_picture": review.get("ProfilePicture") or "",
+            "images": review.get("Images") or [],
+        }
+        for review in record.get("user_reviews") or []
+        if isinstance(review, dict)
+    ]
+    return result
+
+
 def main() -> None:
     records: list[dict[str, Any]] = []
     seen: set[tuple[str, str]] = set()
@@ -32,7 +59,7 @@ def main() -> None:
             key = dedupe_key(record, source, index)
             if key not in seen:
                 seen.add(key)
-                records.append(record)
+                records.append(compact_record(record))
     OUTPUT_PATH.write_text(json.dumps(records, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"{len(records)} unique records written to {OUTPUT_PATH}")
 
