@@ -7,7 +7,7 @@ name = "tenant-converter"
 version = "0.1.0"
 description = "Convert Google Maps scraper records into Kofeo tenant data"
 requires-python = ">=3.11"
-dependencies = ["openai>=1"]
+dependencies = ["openai>=1", "selenium>=4"]
 
 [tool.setuptools]
 py-modules = []

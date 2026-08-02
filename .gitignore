@@ -5,6 +5,7 @@ __pycache__/
 .DS_Store
 *.egg-info/
 result/
+*_enriched.json
 .pycache/
 .agents/
 .archive/

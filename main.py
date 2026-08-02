@@ -8,6 +8,7 @@ from typing import Any
 
 from converter.assemble import assemble
 from converter.enrich import enrich
+from converter.enrich_images import enrich as enrich_images
 from converter.facts import extract_facts
 from converter.validate import validate
 from tools.extract_menu import image_inputs, normalize_menu
@@ -27,7 +28,9 @@ def extract_scraped_menu(facts: dict[str, Any], client: Any | None = None) -> di
         return None
 
 
-def convert(record: dict[str, Any], client: Any | None = None) -> dict[str, Any]:
+def convert(record: dict[str, Any], client: Any | None = None, *, enrich: bool = False) -> dict[str, Any]:
+    if enrich:
+        record = enrich_images(record)
     LOGGER.info("Extracting scraper facts")
     facts = extract_facts(record)
     menu = extract_scraped_menu(facts, client)
@@ -51,11 +54,11 @@ def write_output(output: dict[str, Any], root: Path, overwrite: bool) -> Path:
     return tenant
 
 
-def convert_all(records: list[dict[str, Any]], root: Path, overwrite: bool, client: Any | None = None) -> list[Path]:
+def convert_all(records: list[dict[str, Any]], root: Path, overwrite: bool, client: Any | None = None, *, enrich: bool = False) -> list[Path]:
     paths = []
     for index, record in enumerate(records, 1):
         LOGGER.info("Converting record %d/%d: %s", index, len(records), record.get("title", "Untitled"))
-        paths.append(write_output(convert(record, client), root, overwrite))
+        paths.append(write_output(convert(record, client, enrich=enrich), root, overwrite))
     return paths
 
 
@@ -63,13 +66,14 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Convert all Google Maps scraper records into Kofeo tenants")
     parser.add_argument("input", type=Path)
     parser.add_argument("--overwrite", action="store_true")
+    parser.add_argument("--enrich", action="store_true", help="Scrape full Google Maps photo gallery before converting")
     args = parser.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(asctime)s | %(levelname)s | %(message)s", datefmt="%H:%M:%S")
     LOGGER.info("Reading scraper input from %s", args.input)
     records = json.loads(args.input.read_text(encoding="utf-8"))
     if not isinstance(records, list) or not records or not all(isinstance(record, dict) for record in records):
         raise ValueError("input must be a non-empty JSON array of objects")
-    for path in convert_all(records, Path.cwd(), args.overwrite):
+    for path in convert_all(records, Path.cwd(), args.overwrite, enrich=args.enrich):
         print(path)
 
 

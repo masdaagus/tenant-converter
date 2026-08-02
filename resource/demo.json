@@ -266,5 +266,315 @@
     ],
     "user_reviews_extended": null,
     "website": ""
+  },
+  {
+    "about": [
+      "Outdoor seating",
+      "On-site services",
+      "Takeaway",
+      "Dine-in",
+      "Delivery",
+      "Great coffee",
+      "Great dessert",
+      "Great tea selection",
+      "Breakfast",
+      "Lunch",
+      "Dinner",
+      "Solo dining",
+      "Good for working on laptop",
+      "Wheelchair-accessible seating",
+      "Wheelchair-accessible toilet",
+      "Coffee",
+      "Healthy options",
+      "Private dining room",
+      "Quick bite",
+      "Vegan options",
+      "Vegetarian options",
+      "Breakfast",
+      "Brunch",
+      "Lunch",
+      "Dinner",
+      "Dessert",
+      "Seating",
+      "Table service",
+      "Toilet",
+      "Wi-Fi",
+      "Casual",
+      "Cosy",
+      "Quiet",
+      "Trendy",
+      "Groups",
+      "University students",
+      "Accepts reservations",
+      "Credit cards",
+      "Debit cards",
+      "NFC mobile payments",
+      "Good for kids",
+      "Paid parking lot",
+      "Paid street parking",
+      "Parking"
+    ],
+    "address": "Jl. Jambi No.47, Darmo, Wonokromo, Surabaya, East Java 60241",
+    "category": "Cafe",
+    "cid": "635395756018953667",
+    "complete_address": {
+      "borough": "Darmo, Wonokromo",
+      "city": "Surabaya",
+      "country": "ID",
+      "postal_code": "60241",
+      "state": "East Java",
+      "street": "Jl. Jambi No.47"
+    },
+    "credit_cards_accepted": "",
+    "data_id": "0x2dd7fb49db045aa1:0x8d16112d94cedc3",
+    "descriptions": "",
+    "emails": "",
+    "images": [
+      {
+        "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn_w54pfXhrERdtFN5GiNGrSoHThuQ4OKGdvLm1cWh3qCHRk7NqGNnW-qhOslTKkbsvzaAquTOGoxzhsX0jRhnUwOWqPGb04vdlmUaWbGmSqYF8yeG_M7BX60GltsZmKrQBhuCo=w224-h298-k-no",
+        "title": "All"
+      },
+      {
+        "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk4BXGxmPy5FWty6G9Scgyph0UTyLkXVBp-pV4xDOMBaqcFlHH2BeCXmN5m6HARNi-aYuPffm04cs6XgbDBrWOnNU7KaIzrYDVSs4Gi284xxHjWQ4N2Ge1DHzIbpqx9FJ69bUBhTepM8dZJ=w224-h298-k-no",
+        "title": "Latest"
+      },
+      {
+        "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn66Y8yCJ8JfdO4seaXSkDzlLCTbm_swy4P4BZuTBrPskIPXFqNv6ZRvUcer9Lre9XaWYtulcyZwXhwqwMQDZiNSoMDdTLPK7Qj1JqYzrVwX8fTGUmYavLWw9oM_fp7ggxQI_M=w224-h398-k-no",
+        "title": "Videos"
+      },
+      {
+        "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnQ3HeQp5SvnoZ-v79BpP0r5hbK4V-s9qZ-eZ2LkOg8ySaO2Gvy1Vu9VssI9Pmv06xhwqItyJzcOZ_7G-jjDkd5CY_-1CC83BLaheQBG35wXqJxEq-dTQwvFj4Hwh3ajNHaiDdaVZTmNyY=w224-h316-k-no",
+        "title": "Menu"
+      },
+      {
+        "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlHNv5c1MjMdVOd58wXckoZqvQ1YYi00jyhdE5jEZBX8BxqfBqq8bOwKf3mqvWdrLWRtDCIy0AKPbJUMOz9YAMKgyxlZQTpU2eScO8OnNaWzC_z_SurApqcz0eXqgSIjPf2wQiYJvJJ8EvT=w224-h348-k-no",
+        "title": "Food & drink"
+      },
+      {
+        "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkBqorl6F6ULwRKYoUo5xf5e-LUjpo8RR0q2imflsveeTpRhrPncXaIalJ2ISsfPZWsKlhgDcpWVKGAbFXuiT_h0owtD3skm-kV5bEkbk65HFUtczdJvDsjxskk07vdbKVAOdln=w224-h298-k-no",
+        "title": "Vibe"
+      },
+      {
+        "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl17PmAT05eGZ3ut6sjZ88Oy1lVKgdc8vLGguGuDcfa8NSZNelrGpnF_bJlpG1mvl2zL_G_kPvRC4h0wNdlsvTkP9Q7xa8UeGmJhd6GiGDtkMKukE2L3Zl8snSYuQHTEkQ-pamU=w224-h398-k-no",
+        "title": "Chocolate Cake"
+      },
+      {
+        "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn_JpXuoOFkfCZhZGyzqBOqd7D7MMx8-tprlJxn-QOugbB-3Lu_qK149GFpChU6cECASYcL2zhWAZ7ggju9V92Vl40uxtygErW_HrZj1cuutl5gnuZZHQHdL2ZlRtIGU8F19p63vT_x_Rvo=w224-h398-k-no",
+        "title": "Granola"
+      },
+      {
+        "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm03L20cU-gQmD750Jj-fOHPyyQPDnsQcUHEw4HysP3QXURO_Ka7KmEULMZKe0LVLMfm5NHZDqJldVy5leKWfGT3gqtlLRUvZZdKGE8i30F4GFCvfqGp5uZ8F-L-UTqcBwUTpR_zeKo_Ng=w253-h298-k-no",
+        "title": "Juice"
+      },
+      {
+        "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnuFCozXmN7tN6N2QIwYX7h-G75bi4ZswwewUIp63TyCONk-CvNzXAHZi-q8mFV_XQSWJPNDGy8ryV1Byw5uqBMd9-n2yuWS4f1lku8RmBhkawOw4MSSMgWGShVL9soxlqiEo3Ombieahc=w224-h298-k-no",
+        "title": "Spaghetti"
+      },
+      {
+        "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmXfAyoHYp2VOPp42zSQ3zujx0y1RQxJDPzG-7a59tjp3U2llac1ZH5SBUL3Geb6V7A4npAv0omUt9xRUWs37v22GG0w7BUdcd02GShFbHYKUwe-2Is8SnWcGaW9c81st7_5cqCnw=w224-h298-k-no",
+        "title": "Chicken katsu"
+      },
+      {
+        "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkSNQkcIonfU7V7L4BHLAj73Zs6q8svQ-y93mMa5qg_JBfcMPPlLxIgVQuIwuPgtQf-5Le8H6i_snMGoQ_KL-TD9jLVpMd5F5-KS5zrBPpW_2mRhKGCU7KewqK0xUnQrBjDG7mo3yu68kef=w224-h398-k-no",
+        "title": "Coffee"
+      },
+      {
+        "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWktcLi5-wUX2o3FwdjNIbfC6KAjvew1ISbz7QPddeDagQ9Cij-gQYQNvdUn9Ug-eJPzJxqvgXjgbnElggnb1pQrcv1dYL-m85_4LFS-z2j2TAzr-mgSGgcC_trg8iNa7tEVyGLItz5nrvo=w397-h298-k-no",
+        "title": "Sirloin steak"
+      },
+      {
+        "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlHjjnJyHYLf10vkHdGJ6iE8oEHEeD4SLsf5u7AHvCF8Xm06yt_NYOlAPROr2uI6p0cxIuZjRHY98vR0PoHNO749vX1FibvFAo2AgVHbFjwy94ZavQl1bwY9a9FjNhUe9c13QdA=w298-h298-k-no",
+        "title": "Latte"
+      },
+      {
+        "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkajnS6RH47Fh_xdFuWstX2Nafiia0Kzfr6FYNWS_t_LaTiV6O23K1rLpnk95UR31GtCAQqrU-lL916ZOK7807weNAMETditmRevZf2wUgLdG6LVNV4WXhFkH2f_Cj7oHyyUi7aTw=w224-h398-k-no",
+        "title": "By owner"
+      },
+      {
+        "image": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnLiqpxwVBesxcWkRjyl972Ed0_jtnCKzA5R6rsBuevrPqeFMUEri_oINug_Mn-gwaDUntGEF0HsN7mU-MX3LF9ZBVzF7_cv2UG-VXsUUORvU6TwTQATQCg20n7UBGvPuwrXMmNhjfMt98=w224-h298-k-no-pi-30-ya359.88742-ro0-fo100",
+        "title": "Street View & 360°"
+      }
+    ],
+    "input_id": "07b24778-c91a-42fb-9ad9-ee073ed1412e",
+    "latitude": "-7.290850",
+    "link": "https://www.google.com/maps/place/VERTE+Caf%C3%A9/data=!4m7!3m6!1s0x2dd7fb49db045aa1:0x8d16112d94cedc3!8m2!3d-7.2908503!4d112.7321814!16s%2Fg%2F11p5s2qtrr!19sChIJoVoE20n71y0Rw-1M2RJh0Qg?authuser=0&hl=en&rclk=1",
+    "longitude": "112.732181",
+    "menu": {
+      "link": "https://drive.google.com/drive/folders/1l1t1ypRp9S5Rr_OCdu8OJqZLYILDXd0e?usp=sharing",
+      "source": "drive.google.com"
+    },
+    "open_hours": [
+      {
+        "friday": "10.00 am–10.00 pm"
+      },
+      {
+        "monday": "10.00 am–10.00 pm"
+      },
+      {
+        "saturday": "10.00 am–10.00 pm"
+      },
+      {
+        "sunday": "10.00 am–10.00 pm"
+      },
+      {
+        "thursday": "10.00 am–10.00 pm"
+      },
+      {
+        "tuesday": "10.00 am–10.00 pm"
+      },
+      {
+        "wednesday": "10.00 am–10.00 pm"
+      }
+    ],
+    "order_online": [
+      {
+        "link": "https://wa.link/l5suen",
+        "source": "wa.link"
+      }
+    ],
+    "owner": {
+      "id": "106593058316292666461",
+      "link": "https://www.google.com/maps/contrib/106593058316292666461",
+      "name": "VERTE Café (Owner)"
+    },
+    "phone": "0811-2112-345",
+    "place_id": "ChIJoVoE20n71y0Rw-1M2RJh0Qg",
+    "plus_code": "PP5J+MV Darmo, Surabaya, East Java",
+    "price_range": "Rp 50–100K",
+    "reservations": [
+      {
+        "link": "/url?q=https://wa.link/l5suen&opi=79508299&sa=U&ved=0ahUKEwi1psmHx86VAxUw7DgGHTkYMroQ2ZABCCgoFQ&usg=AOvVaw24ByadYYCzvshk0LoxKmNY",
+        "source": "wa.link"
+      }
+    ],
+    "review_count": "959",
+    "review_rating": "4.700000",
+    "reviews_link": "",
+    "reviews_per_rating": {
+      "1": 18,
+      "2": 8,
+      "3": 24,
+      "4": 122,
+      "5": 787
+    },
+    "status": "",
+    "street_view_url": "",
+    "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn_w54pfXhrERdtFN5GiNGrSoHThuQ4OKGdvLm1cWh3qCHRk7NqGNnW-qhOslTKkbsvzaAquTOGoxzhsX0jRhnUwOWqPGb04vdlmUaWbGmSqYF8yeG_M7BX60GltsZmKrQBhuCo=w408-h543-k-no",
+    "timezone": "Asia/Jakarta",
+    "title": "VERTE Café",
+    "user_reviews": [
+      {
+        "name": "Yussaq “Jo”",
+        "description": "Everything good!\n\nI ordered Chocolate Cake but FLOURLESS. And it’s amazing, the cake is dense but soft, including one scoop of ice cream and crumbles. The chocolate flavor is on point, sweet and bitter. Mix them together and melted in your mouth. So yummy.\n\nTheir coffee also nice, ordered the classic one, iced cappucino but the coffee is nice! I love it.",
+        "text_original": "Everything good!\n\nI ordered Chocolate Cake but FLOURLESS. And it’s amazing, the cake is dense but soft, including one scoop of ice cream and crumbles. The chocolate flavor is on point, sweet and bitter. Mix them together and melted in your mouth. So yummy.\n\nTheir coffee also nice, ordered the classic one, iced cappucino but the coffee is nice! I love it.",
+        "profile_picture": "https://lh3.googleusercontent.com/a-/ALV-UjURgfA07IIjU8rxQY3zduoUSSgTQt7cnaA_QGJUIMpTOnGhEKW-bw=s120-c-rp-mo-ba12-br100",
+        "images": [
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmNoE0j1DiOjoB2_vI98tksyMhS0IP0ZKSXGAuf7YyDRIc1mRMiruobEl1kA7GFMueFryYG6B7W15q5JOjWjZIg5UvLxbS_0EEe42k2CjFbIfQIvlokgxze3cgDC8EbUSq6DwxPR10rvI_A=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmMowWLN6FnADPXamBopVxUJ4zAugF0f6vMS83de3iWIk7TiLzn6P8CaJ93InDYX8k67HjkIwLz7WEZnFPM0Y1FA89y1-cmqDMhZa4cuxMuDlqvU3qdBsx_-PKHxnFF4OWQUg44GY6S88mem=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmN68Cu036SHMUbpvxdHxWonTnLOCOx8FKeWg4Y336jZ7wFARtpkBz0aoN7bZ-30CoVy5wxiC87P1bGkeEuhvXOGpkuuBl60Bq3t5pFmqpof6xFCZWhTVZzvtFV3gS1h2Uyyx1LOGyOXVBE=k-no"
+        ]
+      },
+      {
+        "name": "Cynthia Weber",
+        "description": "We had the gyoza, BBQ cauliflower and the Pad Kra Pao and it was delicious!! the BBQ cauliflower was my favorite 10/10. And the Roojak smoothie, which tasted like banana, slightly like spinach and a bit nutty. Maybe like almond.\nThe atmosphere is good and the staff is nice.\nAlso there are many vegan options which I loved.\nI would definitely come back here :)",
+        "text_original": "We had the gyoza, BBQ cauliflower and the Pad Kra Pao and it was delicious!! the BBQ cauliflower was my favorite 10/10. And the Roojak smoothie, which tasted like banana, slightly like spinach and a bit nutty. Maybe like almond.\nThe atmosphere is good and the staff is nice.\nAlso there are many vegan options which I loved.\nI would definitely come back here :)",
+        "profile_picture": "https://lh3.googleusercontent.com/a/ACg8ocJhFWWK1YS3O0HPrki7p3AQ52M0d6cFuEyG_-4OyHsm6jxRmw=s120-c-rp-mo-ba12-br100",
+        "images": [
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmMjsYb7qQ1I6hJgtXvQ3NUFhfgvyCEp8wfd-cJEJ9njrRnUH252WuD4i710BNl4eEfFX6DmixJvE_4vY669wKsfE-mKSC_tH8cZWbZL5g_rVTTrMidZw1xcvJDps1D_hH-VCQmQ196GD6pN=k-no"
+        ]
+      },
+      {
+        "name": "Ibel",
+        "description": "randomly visit, we didn’t know this was a vegan resto but it was amazing. kata laki gw “haram wallah it’s saturday but no one here. the place nice, the food delicious. will definitely come back again to try other food”.",
+        "text_original": "randomly visit, we didn’t know this was a vegan resto but it was amazing. kata laki gw “haram wallah it’s saturday but no one here. the place nice, the food delicious. will definitely come back again to try other food”.",
+        "profile_picture": "https://lh3.googleusercontent.com/a-/ALV-UjWHl-p1TW-vq1dim2pjKeo13viBWqxCS1Agy23SVdnbKwf1zznW=s120-c-rp-mo-ba12-br100",
+        "images": [
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmPTzZmWYShp49XK8P1Z-iQhxh7HOF03_LE-9sUtg7gPwRZgw4x8qYbUqcaMPPZ1zSyqWGtFe1HTxCodpC2TOL0oeHNnvKuD8nTQ6hVpGaSCvqvk-0G2ZlqMSWvVbZIqKnUVQ9f7ZRTrMVw4=k-no"
+        ]
+      },
+      {
+        "name": "genjidae",
+        "description": "we had amazing experience at verte. all the food was delicious. our favourite has to be the korean salad, the portion was huge and very tasty!",
+        "text_original": "we had amazing experience at verte. all the food was delicious. our favourite has to be the korean salad, the portion was huge and very tasty!",
+        "profile_picture": "https://lh3.googleusercontent.com/a-/ALV-UjVq5f0CuKPp63zVwQhTXz1A-kqckKO5tthFmvhz84BTHNjKaJk=s120-c-rp-mo-ba12-br100",
+        "images": [
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmOeZTl-z4TeC8Kd7_becMH1IcMgjoJLK01CmaNkIxQMtZqhAPzrCAsmy_kWoxq78rg2aNwymTixYJvyz7yLylUda3JZbzqHlVG_x_JHU_LDR3uoz8ZcmdoQoNEpCugo-ofZuuL8K2a0nmo=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmNFfJwdluIKkdEHCZVsLZEsRtX5rhw4-oon1txa6rGNluVh8XqIkHonly8UZ-LbWF_iCTOxCC4Smbjm4ECS7vnx65POulUznN042f6bRI6oIiPBRxH3HDw9-Id_vlTI2BC5_cN_rQIolUW4=k-no"
+        ]
+      },
+      {
+        "name": "CY Gan",
+        "description": "This vegetarian /vegan cafe offers a lovely setting with a peaceful and tastefully decorated interior. The menu provides good variety, and I found every dish I tried to be well-prepared and flavorful.\n\nIt's clear why this place has become so popular.\n\nI particularly enjoyed the truffle carbonara - the sauce was perfectly balanced - and the flaky pastry mushroom soup, which had a rich, comforting taste.\n\nThese were among the better vegetarian dishes I've had in recent memory. Worth visiting if you're looking for quality meat-free options.",
+        "text_original": "This vegetarian /vegan cafe offers a lovely setting with a peaceful and tastefully decorated interior. The menu provides good variety, and I found every dish I tried to be well-prepared and flavorful.\n\nIt's clear why this place has become so popular.\n\nI particularly enjoyed the truffle carbonara - the sauce was perfectly balanced - and the flaky pastry mushroom soup, which had a rich, comforting taste.\n\nThese were among the better vegetarian dishes I've had in recent memory. Worth visiting if you're looking for quality meat-free options.",
+        "profile_picture": "https://lh3.googleusercontent.com/a/ACg8ocKz-U2Pd18cR-MOHypYnQClcf-4nAK3RK5F4F9bOpiJh-IrEA=s120-c-rp-mo-ba12-br100",
+        "images": [
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmN6JY_aGAzOdT6o4wyuuBMut35TCAeYVvbvw8MhCVfVxzST4MTM5G2OAQr0DNwIrSGn04nwx3OOxlU1CxSXuIzGvGw61YsodFbvIPuNEyXnUKUkvn7gzYl0kHuh3MlBkopRF63x=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmPqz6H7hI1cMNK4Fai8gWNQpYHvuHB99n-o1Jhwcaoxgr7J-8qTz3FSfyrL0M1qzFrbGm2RJuP4-Mb8gjcYjC0SsYi07JIhmxVK7XU7-oWr9klhI2PoBtxVYBq3HyrgC1iIa3-_=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmP-N1eSF9I2zcI2cFUS6YpemFAxJyWtQwM_kTLILwQMspqjKSVCIzH6ptXdWK2qKW9cXyyYkyXY1-lgFkOLRSTBN46RizQ6XEnv2YgPHoUXD0KzN0k8IvmMQl3-kiTPfGuE0eD4=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmNiwjUCAagZufGf9wGxjeHTeseRvKLZebLzyWw9NG1Zdvc7ntrbfb18kW_hC56Qs02fHEsLPvi4aHwGvx_erkLKDE07JKVuwD0HfsblBBgHnP_ldHwsS55Rg0Nld7MCbkzHBtaZGA=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmMTX9Gh70kr30r3QK9AbtmfMWfqgBevAjCberprpWiQZfJ-Rc4eiT6K3KrCz9cINYrbrDvRDkRxxM9Rn3aJOo82MmPV9rxp0wB4LJKnTSOTblw2hLR9ngpsAn6PYRlDDizKkJHP=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmOrfMFyy_fZIZJiYaDD0cJdYQtI243XVkiWjLbv-p8YEjBTxhIysuuJDjCCkWddrB66dKMZAHLIY9m24hHjjVAdBPzXvrrJu6ALIXSX0nn34-02WRJyHcPnsGTVvNmPdoNhTMGBWg=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmPJLWJEGwOXjQMUia8RwYaLekLBQ-cXojAeu0NMhtu8AOdUgOa3AlgWxSBTsm3q6dvjj_2vPxa31QwUo9IXBxeLjMF0BxXYsfU7Ma1I63PJ9rqokjp_UGeRGMyCfvcc5NCT3cM=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmMjc4WEbTF1JjirU7tbNmLxS8d-W9dLikN3oSaLKJHECJs0JR8WPvkufBA8NBgSUV4jiNWqnlVURf0YRHphSD1TpW_mdLpmyu5G-DHMbm7gasQw19MhXRI-F2Qoi-HG6sfmbEZF5g=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmM-NUi7_wR_qly96WH-8KAw08C6mN3He_TRrERBAqBAy_ghsD21h65XXl6r1s8EmJacCEL4HbJfQwnR408ADO7sMSOf-JUn59HEKSckUSiljck_9et-P9aU-AFCGAjMMzfu-kOW=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmOzYUZpJjBI2znHTkm-vxsfBi1SWZL6R05A4eMGCNLQ4_zhnIA4Sxbr2JnnT1QAD3jSJ56ftqKfpxh4zeqpwLwW2147NohMXBV7_TfHpsWGhBJcsKNVfFqglMsmC7HtqWfNHyzJ=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmMmlE6vfQYgMOD66G9ABmroN9KZVaOkW7mTGKPbhEed9PxR9Kqe2cqrkh_eLaJDEz9OQVJpWzWQHKscU40MBUue6RclvapPbhcO1fngXOag4-4OEHg58PFGKUBAM1SMTc9elT7y=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmPxyIB8I0NNtN7vk4NQnL0bbWaIwcmF7FF7GxTxRnh-ubtnAaAVJQEt6BWDAFzfB6hPiJKsyK5Y_RY35-dhGbVAeRGdNoRvR-wInS-Je8lYKdkftIVcQqClr5-PvJ9gxvp0pFL1=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmMbIqvjUCYL-vKU6aey-hQRjR78xyKVYR_b-2dtI6I2iOJVhqkjjWl5O6zPId-rP9U_I9RAQLjtk0olr2Uq9Ep-wphfBP-jzJhLPzI3eVP6meBWgsZdld3mP0gOwwrrJaCuyi4=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmMjbqg-lc4gkTP_Gx2sVNOrrgMsA4FStXIu5CR6PVL4B39RfPVvSXfYSesJZdmmLXvdR5oossUlM0n1nhCV9Ef0Z2MA5fLB-xs5eGPWj_YdScrCetDKPVjpKvTVvZl5h8mfipFtYQ=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmO9F5hKjnb-oh8XLEcm4xJws3sLpO1GeoaNMFUOv7ueMlnIaGsIC6cmjNKwbfPWoKgciIkQsVGlLKuvS1NlD64D3PlDIc-2PPyKWVdZlRzu3A4NqJ7uy7aTnZXkzRk-Ym4rlqS8=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmO6DtGucfFZ87xT8yrgV7ukjfqS3hz9dj51YXzNjP0eUb0L4gb6mOs_y4wolILuTFltH6pdHGcPWBCVQkSorp7DfXJjORLFz0fkmkLhUJOYNbfWwm7894SfVA3ijo3snSP5S57R=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmNPgx5CcfbCdnn6CI8xwPBBAkL0BMuh-0L6nQQsY6hBkMbOuuBG7Trwm6UoYcPnQB6IFUQw5w8iD6KKC_Tju1Hi8PYQOmHTlVIscTD4kJub7ZJ-8vjmd3dVr2Q_SruAKWTkkT4r=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmNLDEPilfr6vtTkt7FSYJ68pdXmzfUu22iu8UD7uCAkFuBFR7fBk3ZqdJ0xQm9ebLjcZxGW1qEG3R-GJA9jvP_xoN8JBvnEXRr1QZV7CMbqRIMNCSnbtmrGBk9skcgmEI0e8ypT=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmNxo1fFQA9bAvxEohKESpfzmB9u_54-c_u2BkIRbobS2yns5ZKehxSroEUFrEH8rDrbxQfxJ_GxZLgeOkSiGaiKn2Ffujk5BkfdagCDvUWUpM975RCDWfCKDE8jjjAYpEXpHrTU=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmMp9jV_VMj2XJPxADVjOCPPllgeX4TIkNKjDjFkm_ZfBH0Xk3YK0_rY61QjPjd__3rT5uxYZLFSotWJWyxgIULPmIwwDdQasP1TMrViB95PWOFlF9mEsWp5N3bEsqbvZ--kMNTB=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmOqhhf-eN-2SKGSzLsHrKElKftr5iamOOcMaSBDLmHogkiCrfSBtSNoaCojfIGOs14bT5BdECCUO7OVi2nSqrbljX4lfRa2Ng1LH8XPlgvqODBEyY5COlh1a2NGH50K1qc1uWEq=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmNWOaWX8J5nHw69yIaztJ5AtTB8qdIN05s7d-h6R1OX1wpHGTd1u7ZT2jhLRgNNtDaLPVUYdqWr4O-XaF6LcoOBapB34gZR2rPtNpS_FqVyXopS0N6a96dYT4CB0eEFTs2N7N6YPw=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmN7P_pgeC97yElCVcw8BWzZpgH11nVqFwyj0PM5CzkvRCsgaKH9Y_pvVnImorTdALbQ5Ce8Epgayj53JCfgTRquTZMiKqYGQWz9LSygkjLryLFdTfXMl8d0FzkLxsunllPhLxT-=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmM1FgV8RgiWh9CWLif_qOYwB2vfEv3O5FCskfOPPSC-KGo6KsQZWCAqqrUcoUYDPwgDhWCbHCmOBE0_5Tp81ZHaSD5hia_A0MK20kLJ-Wi-BYF8oEApjKQWi7v5Nln5uDbQ-nNyIA=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmMXvWGcpketjRt_KvUb5I5kGgitGuDy6OTFbifq84Zejh84272k8WB0P_bgVyg6DL3UMy-RnormasgK6NGfrM5yXU1yyoqWL0BaRtabHycVZH-saaoR-I8EL_9vK_hbO7QXSvGA=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmNGe7g2IK-BxYE-gxsBke3HwAxfRsLcqzUou8RenPBbqit31MPhYbrFGZhzL3V9jUreyNbZ0YgCDNCFdlSByyGHKhAaK1pwSDz_GPU9W53NCqyQwzKqRNBTDuuZcArwjbWZrZKnrA=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmOhE9shAFuBT3v7JcZ21XtOo0U-lsjpmuxQMg0ygqXi1j7FWiOUby3PGgr7-noJuN_VPMhTGIFgeEcldMQslGx0z-ERk_UGAdJh9YwoXfUMEZvhCDZLf_vA8kubVdzYnf9S6ikP=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmNM3ekhpT13U4D5Uh3WDUDfkH333haVjGW8YHwGvOjq8tTeguhsnDRrtUS4DFL7PO34cxG8hM0sfZ0-AQr16S5LlP0joInXk6IsYWJFIISvH-cQuWn5r6mHMBWx5ZXsiiH_x38J=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmPohZ9JGMLCPpPTQ6yhbpPEjxi_L9zXn3MHjxgKAs10YHp1DSJQ0GU5DOzMGUaKYJR9EqUwBQ_2NXDqk-U4WgLdKuL4yfrTKciTjVXO0FIjSYYWlnTM6TRNuV5j2nXG6VV2iqZ_=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmOxnVK5_x31Kw-lL0jPBI3bRDsD0apxqkI06boLbIcOsY0j0FL7BNY5h2cZtbQRWKaeMR0-Euk8PVl0LDmoE2BgnDvazRu2e1e25XLe7ffryX60XgUVuKo9qNTHgDPgUwlmxiaP_Q=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmPLO15rWwAxl_h4TcUTJFsB5JRyT7ISLs50C6jIXmo2qZPIAECZXejT2JRl_Z6xq0ULwcFiys6OZa8L0bz1qyejnAOWUbhYl4yRnbnNdaS-4qMxtrUh2RoBHxoZZwbHTCC74U1A=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmOV_im45B5YkT1mMppF1Zaj410E0qXZt62R7Kf6nJdfG-mKB9IQTkeBLjb4oL46qywbDnqE1jphwjjBxVc6ojK4NpsTnqSA3hKRThTdzy7Nk6yHFeeOMkvGC8Gh6xs_g00iqjrz=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmN5sWQnmSztajhMPHnjP6m87HjBqtgsWuVQFFEO9VHixMr0UWgnKi5O96KP0jepoLFYTnTIpuWH2tRXcI0UfTcZ5nMJ-hUKuyxeyjoUFsgCXxQ18oKPv91hnPgA_BEZVPsP8abc=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmPN4nyYMysra0jT6hQa7paTcqDXpIM9jZmBFTl0phV-IoIV0r0NjSzeyw0k9qG_zW0DM4GuptBUmTxPKFLCnI05u__SQVWNqPvKSGqWj4haCMQGppNS7hd5_0vIE7AURIiBvF2h4Q=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmNvpToLZkeGcdKkGfL1XVfAXSND77mypIlddT8717dr06q8htwdXuQuMpEmdMvMvDTbCDXeW6MQltY-8D0MMDxN55VPvDAxMNPsBJCKw-9vp6JNErHy-gCtL7ol9NzvXDL7AHM=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmNpz411VLT03JltdFVk8xeXNENFtuTwKwzrh9DlKdEyZRm7Adbj6qD1LSfjmyDleY3g8z_bfkvL6qxSnxNhJnJL1wRyP1R7n8ae0kn9yA6usWflDx5MDh7p1rdoBEYnko7dBu0_PQ=k-no"
+        ]
+      },
+      {
+        "name": "Zain Zabidin",
+        "description": "The veggie steak was delicious with a great texture and rich flavor. Cozy place, friendly staff, and a perfect spot for a healthy meal. Highly recommended!",
+        "text_original": "The veggie steak was delicious with a great texture and rich flavor. Cozy place, friendly staff, and a perfect spot for a healthy meal. Highly recommended!",
+        "profile_picture": "https://lh3.googleusercontent.com/a-/ALV-UjX-DH6O5UGvDYjQr5ipih4HOoHa-lXPs55YD3mMq66Ua9LBDrXg=s120-c-rp-mo-ba12-br100",
+        "images": [
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmOwkWwNH--RiOy7qEeup9zXXvUfYqxJBGg8ZuU2y1COxCq7dJDNPBpNPvhhG8rjn0U2CqrVftW2gjbgO-aEbooib8-d5e9cOUSLZeX1i7GCCL7Of6IYDn63WhCgM1nYgvRfm-rhXekGbc0p=k-no"
+        ]
+      },
+      {
+        "name": "Tan Xin Ya",
+        "description": "great lunch spot, with nice ambience and kind service staff. pulled mushroom tacos and the cauliflower dish were delicious, still thinking about how they made the texture so similar to meat!! we were very impressed, wish we had more stomach space to try other things on the menu. good value for money, accepts card payment too",
+        "text_original": "great lunch spot, with nice ambience and kind service staff. pulled mushroom tacos and the cauliflower dish were delicious, still thinking about how they made the texture so similar to meat!! we were very impressed, wish we had more stomach space to try other things on the menu. good value for money, accepts card payment too",
+        "profile_picture": "https://lh3.googleusercontent.com/a/ACg8ocKWws9Yj6xzZ5uOfI7_v3kNC2xRZxRTF0OS98n1hPPCybTKtg=s120-c-rp-mo-br100",
+        "images": []
+      },
+      {
+        "name": "Susanne Maurer",
+        "description": "Food is delicious, many vegan options!\nGreat service! We visited twice while staying in Surabaya.",
+        "text_original": "Food is delicious, many vegan options!\nGreat service! We visited twice while staying in Surabaya.",
+        "profile_picture": "https://lh3.googleusercontent.com/a/ACg8ocLVBvyu4_ZpkhxcnHcHN7Kklu7_k0_fHWzngWnzIdqus7IIrg=s120-c-rp-mo-ba12-br100",
+        "images": [
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmNts3xdmovTMVXxoMguSx_iTpdBDWJfUjHCCK34rkhXoiaw3RbZ0fag9k3e0I94oY1HdZV0i6HKrm5xL86VC2Mdw75JBboFsLq8T8gtrby0R_LAftKXlrX26iXurDbGQPT86BrAi30tHW2g=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmOP96pKavkLKKizepL7tsJdHAbiacC3Niidvo1-i_IE18s4svr2SqzdBPdBBcJd3nrR-3kNXbf-6wNKwfU_zxn8vvziQEqzSLPBsAW7v3YlGSGWOoLe4LYR6GjhU1JgZzsi-5hbwMjgPMw=k-no",
+          "https://lh3.googleusercontent.com/grass-cs/ACvplmPJ85xFy4jdgegxUA0mx9kyOZ_rZzRBtUozEYaVYlYwxUsxm1YSUxZR_okMEosrKk7zIx4hBrpzOgI_sHqz6Wx_qMrat-jNhJep9pXQFaVYlNqQSmbaqT9LXL9EVXBJA3PSg1G15wAmfZ_D=k-no"
+        ]
+      }
+    ],
+    "user_reviews_extended": null,
+    "website": "https://linktr.ee/Vertecafe"
   }
 ]
