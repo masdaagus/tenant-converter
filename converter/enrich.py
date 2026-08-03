@@ -2,9 +2,10 @@ from __future__ import annotations
 
 import json
 import os
+import time
 from typing import Any
 
-from openai import OpenAI
+from openai import OpenAI, APIConnectionError, APITimeoutError, InternalServerError
 
 SCHEMA = {
     "type": "object",
@@ -100,7 +101,8 @@ def enrich(facts: dict[str, Any], client: Any | None = None, menu: dict[str, Any
             "Create exactly three useful categories and at least six products in every category. "
             "When price_range is present every price_value must be within its inclusive bounds. "
         )
-    response = (client or OpenAI(base_url=os.environ.get("OPENAI_BASE_URL") or None)).responses.create(
+    api = client or OpenAI(base_url=os.environ.get("OPENAI_BASE_URL") or None, max_retries=0, timeout=130)
+    request = dict(
         model=model,
         instructions=(
             "Create grounded tenant content for a Kofeo storefront. Preserve known facts. "
@@ -113,6 +115,11 @@ def enrich(facts: dict[str, Any], client: Any | None = None, menu: dict[str, Any
         input=json.dumps(context, ensure_ascii=False),
         text={"format": {"type": "json_schema", "name": "tenant_enrichment", "strict": True, "schema": SCHEMA}},
     )
+    try:
+        response = api.responses.create(**request)
+    except (APIConnectionError, APITimeoutError, InternalServerError):
+        time.sleep(5)
+        response = api.responses.create(**request)
     if not response.output_text:
         raise ValueError("OpenAI returned empty enrichment")
     result = json.loads(response.output_text)

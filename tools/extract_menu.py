@@ -109,9 +109,19 @@ def normalize_menu(images: list[dict[str, Any]], client: Any | None = None) -> d
         input=[{"role": "user", "content": images}],
         text={"format": {"type": "json_schema", "name": "menu", "strict": True, "schema": MENU_SCHEMA}},
     )
-    if not response.output_text:
+    text = None
+    if getattr(response, "output", None):
+        text = response.output_text
+    elif getattr(response, "choices", None):
+        text = response.choices[0].message.content
+    if not text:
         raise ValueError("OpenAI returned an empty menu")
-    menu = json.loads(response.output_text)
+    text = text.strip()
+    if text.startswith("```"):
+        text = text.split("\n", 1)[1].rsplit("```", 1)[0]
+    menu = json.loads(text)
+    if "categories" not in menu:
+        menu = {"categories": [{"name": name, "items": [{"name": item["name"], "price": str(item.get("price", "")), "description": str(item.get("description", ""))} for item in items]} for name, items in menu.items()]}
     validate_menu(menu)
     return menu
 

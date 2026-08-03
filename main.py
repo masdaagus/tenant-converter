@@ -7,7 +7,7 @@ from pathlib import Path
 from typing import Any
 
 from converter.assemble import assemble
-from converter.enrich import enrich
+from converter.enrich import enrich as generate_content
 from converter.enrich_images import enrich as enrich_images
 from converter.facts import extract_facts
 from converter.validate import validate
@@ -35,7 +35,7 @@ def convert(record: dict[str, Any], client: Any | None = None, *, enrich: bool =
     facts = extract_facts(record)
     menu = extract_scraped_menu(facts, client)
     LOGGER.info("Requesting OpenAI enrichment using configured model")
-    generated = enrich(facts, client=client, menu=menu)
+    generated = generate_content(facts, client=client, menu=menu)
     LOGGER.info("Assembling Kofeo tenant files")
     output = assemble(facts, generated)
     LOGGER.info("Validating generated tenant")
