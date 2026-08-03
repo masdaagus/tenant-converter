@@ -1,11 +1,11 @@
 # UMKM Scraper-to-Tenant Converter
 
-Convert one Google Maps scraper record into a Kofeo tenant folder for the Store Front template.
+Convert Google Maps scraper records into Kofeo tenant folders for the Store Front template.
 
-The converter reads a scraper JSON array, uses its first record, and writes:
+The converter reads a scraper JSON array and, for every record, writes:
 
 ```txt
-src/tenants/{tenant-slug}/
+result/{tenant-slug}/
   config.json
   assets.json
   data.json
@@ -13,6 +13,8 @@ src/tenants/{tenant-slug}/
     home.json
     menu.json
 ```
+
+Copying a generated folder into the target project's `src/tenants/{tenant-slug}/` stays manual.
 
 ## Source of truth
 
@@ -22,7 +24,7 @@ Before changing the converter, read these files in the target project:
 - `src/templates/kofeo/lib/validate-data.ts` — runtime validation rules
 - `src/templates/kofeo/lib/resolve-data.ts` — how IDs are resolved for the UI
 
-This repository's `resource/templates-rules.md` and `resource/tenant-data-rules.md` explain the same architecture and authoring rules. The target project's TypeScript contract wins if they differ.
+This repository's `docs/templates-rules.md` and `docs/tenant-data-rules.md` explain the same architecture and authoring rules. The target project's TypeScript contract wins if they differ.
 
 `expected/` is the structural role model. Every field and section present in its `config.json`, `assets.json`, `data.json`, `pages/home.json`, and `pages/menu.json` must be present and non-empty in generated output, unless the target Kofeo contract explicitly makes that field optional.
 
@@ -56,15 +58,17 @@ Use `open_hours` nowhere: the current Kofeo contract has no destination for it.
 
 ## Products
 
-First mine menu-item candidates from `user_reviews[].Description`, `user_reviews[].text_original`, and meaningful `images[].title` values. Ignore gallery labels such as `All`, `Latest`, `Videos`, `Menu`, `Vibe`, `By owner`, and `Street View & 360°`.
+When scraper images titled `Menu` exist, they are OCR'd first (`IMAGE_MODEL`). OCR item names and prices are locked as printed — they may fall outside `price_range` — and OpenAI only pads the remaining category/product quotas.
 
-Use mined names first. OpenAI may create additional products only when required to fill the categories and page sections expected by the Kofeo tenant shape. If `price_range` is present and parseable, generated prices must stay within it.
+Without menu images, mine menu-item candidates from `user_reviews[].Description`, `user_reviews[].text_original`, and meaningful `images[].title` values. Ignore gallery labels such as `All`, `Latest`, `Videos`, `Menu`, `Vibe`, `By owner`, and `Street View & 360°`.
+
+Use mined names first. OpenAI may create additional products only when required to fill the categories and page sections expected by the Kofeo tenant shape. If `price_range` is present and parseable, invented (non-OCR) prices must stay within it.
 
 ## Assets
 
 Use scraper `images[]` and `thumbnail` first. Create stable kebab-case asset IDs and reference them through `assetId` or `assetIds`; never put raw image URLs in page JSON.
 
-If scraper images are empty or insufficient for the required Kofeo sections, search Unsplash for relevant images using the business category and grounded product/context terms. Read `UNSPLASH_ACCESS_KEY` from the environment. Never hardcode API keys.
+If scraper images are insufficient for the required Kofeo sections, the home slots are padded with gallery images from `resource/assets.json`, and product images are assigned from its category buckets (e.g. drink → coffee/non-coffe). No external image search is performed.
 
 ## OpenAI
 
@@ -74,10 +78,10 @@ Use the official Python `openai` SDK for generated content. Read credentials and
 OPENAI_API_KEY=
 OPENAI_MODEL=
 IMAGE_MODEL=
-UNSPLASH_ACCESS_KEY=
+OPENAI_BASE_URL=   # optional: custom gateway
 ```
 
-`IMAGE_MODEL` is used for vision OCR of scraper images titled `Menu`. When those images exist, products are grounded on the board first; the text model pads to the required category/product quotas. Without menu images, enrichment falls back to review/image-title mining.
+`IMAGE_MODEL` is used for vision OCR of scraper images titled `Menu`. When those images exist, products are grounded on the board first; the text model pads to the required category/product quotas. Without menu images (or when OCR fails — it is non-fatal), enrichment falls back to review/image-title mining.
 
 Request structured JSON where possible. Validate generated values before assembling output: required strings must be non-empty, prices must obey available bounds, and every referenced ID must exist.
 
