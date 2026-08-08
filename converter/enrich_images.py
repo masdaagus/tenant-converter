@@ -7,7 +7,7 @@ Usage:
 
 For each record, uses tools.scrape_gallery to get ALL photos per gallery tab,
 then merges into record["images"] (dedup by identity, highest resolution wins).
-Existing images (Videos, Street View, By owner) are preserved.
+Specific tab labels take precedence over the catch-all All tab.
 """
 from __future__ import annotations
 
@@ -22,15 +22,41 @@ def image_identity(url: str) -> str:
     return re.sub(r"=w\d+-h\d+(?:-k-no)?$", "", url)
 
 
-def image_resolution(url: str) -> int:
-    """w × h from =wNNN-hNNN suffix, or 0 if missing."""
-    match = re.search(r"=w(\d+)-h(\d+)", url)
-    return int(match.group(1)) * int(match.group(2)) if match else 0
+def image_dimensions(item: dict) -> tuple[int, int]:
+    """Extract width and height from image item, return (width, height).
+    
+    Priority order:
+    1. Explicit width/height from scraped metadata
+    2. Parse from URL parameters (=wXXX-hYYY-k-no)
+    3. Missing dimensions returns (0, 0)
+    """
+    # Priority 1: Explicit dimensions from metadata
+    if "width" in item and "height" in item:
+        w = int(item.get("width") or 0)
+        h = int(item.get("height") or 0)
+        if w and h:
+            return (w, h)
+    
+    # Priority 2: Extract from URL string
+    url = item.get("image", "") or item.get("url", "")
+    if not isinstance(url, str):
+        return (0, 0)
+    
+    w_match = re.search(r"=w(\d+)", url)
+    h_match = re.search(r"-h(\d+)", url)
+    if w_match:
+        w = int(w_match.group(1))
+        h = int(h_match.group(1)) if h_match else w  # Square if only width given
+        return (w, h)
+    
+    # Priority 3: Missing dimensions
+    return (0, 0)
 
 
-def normalize_title(raw: str) -> str:
-    """Normalize gallery tab titles: lowercase then title-case for consistency."""
-    return raw.strip().title()
+def image_resolution(item: dict) -> int:
+    """Calculate resolution from image item. Returns width × height."""
+    width, height = image_dimensions(item)
+    return width * height
 
 
 def enrich(record: dict) -> dict:
@@ -56,33 +82,35 @@ def enrich(record: dict) -> dict:
         print("  No images from scrape")
         return record
 
-    # Transform scrape output {label: [urls]} → demo.json format [{image, title}]
     new_items = []
-    for label, urls in label_urls.items():
-        title = normalize_title(label)
-        for url in urls:
-            new_items.append({"image": url, "title": title})
+    for label, items in label_urls.items():
+        title = label.strip()
+        for item in items:
+            if isinstance(item, dict):
+                new_items.append({"image": item.get("url", "") or "", "title": title, "width": item.get("width", 0), "height": item.get("height", 0)})
+            elif isinstance(item, str):
+                new_items.append({"image": item, "title": title})
 
-    # Merge: keep existing + new, dedup by identity, highest resolution wins
-    merged: dict[str, tuple[str, str, int]] = {}  # identity → (url, title, res)
-    for item in record.get("images", []):
+    merged: dict[str, tuple[str, str, int]] = {}
+    for item in [*record.get("images", []), *new_items]:
         if not isinstance(item, dict):
             continue
         url = item.get("image", "")
         if not url:
             continue
         identity = image_identity(url)
-        res = image_resolution(url)
-        title = normalize_title(item.get("title", ""))
-        if identity not in merged or res > merged[identity][2]:
+        title = str(item.get("title", "")).strip()
+        res = image_resolution(item)
+        existing = merged.get(identity)
+        if not existing:
             merged[identity] = (url, title, res)
-
-    for item in new_items:
-        url = item["image"]
-        identity = image_identity(url)
-        res = image_resolution(url)
-        if identity not in merged or res > merged[identity][2]:
-            merged[identity] = (url, item["title"], res)
+            continue
+        best_url, best_title, best_res = existing
+        if res > best_res:
+            best_url, best_res = url, res
+        if best_title.casefold() == "all" and title.casefold() != "all":
+            best_title = title
+        merged[identity] = (best_url, best_title, best_res)
 
     record["images"] = [{"image": url, "title": title} for url, title, _ in merged.values()]
 

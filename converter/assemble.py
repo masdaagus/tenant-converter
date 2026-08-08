@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 from typing import Any
 
-from converter.facts import image_type, slugify
+from converter.facts import image_type, slugify, image_identity, image_resolution
 
 RESOURCE_ASSETS = Path(__file__).resolve().parent.parent / "resource" / "assets.json"
 PRODUCT_ASSET_CATEGORIES = {"food", "coffee", "non-coffe", "snacks"}
@@ -67,9 +67,40 @@ def assemble(facts: dict[str, Any], generated: dict[str, Any]) -> dict[str, Any]
             page_urls.add(item["imgUrl"])
     if len(page_sources) < len(HOME_ASSET_IDS):
         raise ValueError(f"tenant requires {len(HOME_ASSET_IDS)} unique page images")
-    page_assets = [{"id": asset_id, "name": asset_id.replace("-", " ").title(), "imgUrl": source["imgUrl"], "type": source["type"]} for asset_id, source in zip(HOME_ASSET_IDS, page_sources)]
+    page_assets = [{"id": asset_id, "name": source["name"], "imgUrl": source["imgUrl"], "type": source["type"]} for asset_id, source in zip(HOME_ASSET_IDS, page_sources)]
     page_urls = {asset["imgUrl"] for asset in page_assets}
     assets = page_assets + [{key: item[key] for key in ("id", "name", "imgUrl", "type")} for item in resource_assets if item["imgUrl"] not in page_urls]
+    
+    # FIX: Track identities (not just URLs) for proper deduplication with resolution priority
+    existing_ids = {item["id"] for item in assets}
+    existing_identities = {image_identity(item["imgUrl"]) for item in assets}
+    best_resolution_by_identity: dict[str, int] = {
+        image_identity(asset["imgUrl"]): image_resolution(asset["imgUrl"]) 
+        for asset in assets
+    }
+    
+    for item in facts["images"]:
+        curr_identity = image_identity(item["imgUrl"])
+        curr_res = image_resolution(item["imgUrl"])
+        
+        # Skip if same identity already exists AND existing has higher/equal resolution
+        if curr_identity in existing_identities:
+            existing_res = best_resolution_by_identity[curr_identity]
+            if existing_res >= curr_res:
+                continue  # Keep existing higher-resolution version
+        
+        # Add as new asset (new identity OR better resolution than existing)
+        asset_id = unique_id(item["id"], existing_ids)
+        assets.append({
+            "id": asset_id, 
+            "name": item["name"], 
+            "imgUrl": item["imgUrl"], 
+            "type": item["type"]
+        })
+        existing_ids.add(asset_id)
+        existing_identities.add(curr_identity)
+        best_resolution_by_identity[curr_identity] = curr_res
+    
     asset_ids = HOME_ASSET_IDS
     categories = []
     category_by_name = {}
@@ -144,7 +175,7 @@ def assemble(facts: dict[str, Any], generated: dict[str, Any]) -> dict[str, Any]
     category_cards = [{"eyebrow": category["name"], "title": cards[index]["title"], "assetId": category_card_ids[index]} for index, category in enumerate(categories[:3])]
     blocks = []
     for index, category in enumerate(categories[:2]):
-        ids = [product["id"] for product in products if product["categoryId"] == category["id"]]
+        ids = [product["id"] for product in products if product["categoryId"] == category["id"]][:5]
         blocks.append({"title": category["name"], "assetId": block_ids[index], "productIds": ids})
     home = {
         "hero": {"eyebrow": home_copy["hero_eyebrow"], "title": home_copy["hero_title"], "description": home_copy["hero_description"], "assetIds": home_hero_ids},

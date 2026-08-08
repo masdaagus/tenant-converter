@@ -16,6 +16,82 @@ result/{tenant-slug}/
 
 Copying a generated folder into the target project's `src/tenants/{tenant-slug}/` stays manual.
 
+## Menjalankan converter
+
+Requirement: Python 3.11 atau lebih baru.
+
+Buat virtual environment dan install dependency dari root project:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -e .
+```
+
+Siapkan environment variable OpenAI:
+
+```bash
+export OPENAI_API_KEY="..."
+export OPENAI_MODEL="..."
+export IMAGE_MODEL="..."
+# Opsional untuk custom gateway:
+export OPENAI_BASE_URL="..."
+```
+
+Jalankan converter dengan file input berupa JSON array yang berisi object record Google Maps:
+
+```bash
+python3 main.py <input.json> [--overwrite] [--enrich]
+```
+
+Contoh:
+
+```bash
+python3 main.py cleaners/data.json --overwrite
+```
+
+Argumen yang tersedia:
+
+- `input` wajib diisi dengan path file JSON input.
+- `--overwrite` menimpa folder tenant yang sudah ada di `result/`.
+- `--enrich` mengambil galeri foto Google Maps lengkap sebelum konversi.
+- `--help` menampilkan bantuan CLI.
+
+Hasil konversi ditulis ke `result/{tenant-slug}/`.
+
+## Google Maps Deduplication
+
+Jalankan perintah dari root project. Script membaca semua file `*.json` dalam direktori input, menghapus record duplikat berdasarkan `cid` atau `place_id`, lalu menulis hasilnya sebagai satu JSON array.
+
+### Menjalankan dengan path default
+
+```bash
+python3 cleaners/dedupe_gmaps.py
+```
+
+Path default:
+
+- Input: `resource/gmaps-scraper/`
+- Output: `cleaners/data.json`
+
+### Menentukan input dan output
+
+```bash
+python3 cleaners/dedupe_gmaps.py \
+  --input resource/gmaps-scraper \
+  --output cleaners/data-2.json
+```
+
+- `--input` harus menunjuk ke direktori yang berisi file JSON.
+- `--output` harus menunjuk ke file JSON dalam direktori yang sudah tersedia.
+- Setiap file input harus berisi JSON array dengan object sebagai setiap elemennya.
+
+### Melihat opsi CLI
+
+```bash
+python3 cleaners/dedupe_gmaps.py --help
+```
+
 ## Source of truth
 
 Before changing the converter, read these files in the target project:

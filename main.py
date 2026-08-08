@@ -62,6 +62,16 @@ def convert_all(records: list[dict[str, Any]], root: Path, overwrite: bool, clie
     return paths
 
 
+def run(input_path: Path, root: Path, overwrite: bool, *, enrich: bool = False) -> list[Path]:
+    records = json.loads(input_path.read_text(encoding="utf-8"))
+    if not isinstance(records, list) or not records or not all(isinstance(record, dict) for record in records):
+        raise ValueError("input must be a non-empty JSON array of objects")
+    paths = convert_all(records, root, overwrite, enrich=enrich)
+    if enrich:
+        input_path.write_text(json.dumps(records, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return paths
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Convert all Google Maps scraper records into Kofeo tenants")
     parser.add_argument("input", type=Path)
@@ -70,10 +80,7 @@ def main() -> None:
     args = parser.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(asctime)s | %(levelname)s | %(message)s", datefmt="%H:%M:%S")
     LOGGER.info("Reading scraper input from %s", args.input)
-    records = json.loads(args.input.read_text(encoding="utf-8"))
-    if not isinstance(records, list) or not records or not all(isinstance(record, dict) for record in records):
-        raise ValueError("input must be a non-empty JSON array of objects")
-    for path in convert_all(records, Path.cwd(), args.overwrite, enrich=args.enrich):
+    for path in run(args.input, Path.cwd(), args.overwrite, enrich=args.enrich):
         print(path)
 
 

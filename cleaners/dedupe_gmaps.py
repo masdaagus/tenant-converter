@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import argparse
 import json
 from pathlib import Path
 from typing import Any
@@ -47,9 +48,20 @@ def compact_record(record: dict[str, Any]) -> dict[str, Any]:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--input", type=Path, default=INPUT_DIRECTORY)
+    parser.add_argument("--output", type=Path, default=OUTPUT_PATH)
+    args = parser.parse_args()
+    input_directory = args.input.resolve()
+    output_path = args.output.resolve()
+    if not input_directory.is_dir():
+        parser.error(f"input directory does not exist: {input_directory}")
+    if not output_path.parent.is_dir():
+        parser.error(f"output directory does not exist: {output_path.parent}")
+
     records: list[dict[str, Any]] = []
     seen: set[tuple[str, str]] = set()
-    for source in sorted(INPUT_DIRECTORY.glob("*.json")):
+    for source in sorted(input_directory.glob("*.json")):
         data = json.loads(source.read_text(encoding="utf-8"))
         if not isinstance(data, list):
             raise ValueError(f"{source} must contain a JSON array")
@@ -60,8 +72,8 @@ def main() -> None:
             if key not in seen:
                 seen.add(key)
                 records.append(compact_record(record))
-    OUTPUT_PATH.write_text(json.dumps(records, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"{len(records)} unique records written to {OUTPUT_PATH}")
+    output_path.write_text(json.dumps(records, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"{len(records)} unique records written to {output_path}")
 
 
 if __name__ == "__main__":

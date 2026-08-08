@@ -5,7 +5,6 @@ import unicodedata
 from typing import Any
 
 IGNORED_IMAGE_TITLES = {"all", "latest", "videos", "menu", "food & drink", "vibe", "by owner", "street view & 360°"}
-EXCLUDED_ASSET_TITLES = {"menu", "street view & 360°"}
 
 
 def slugify(value: str) -> str:
@@ -77,26 +76,22 @@ def extract_facts(record: dict[str, Any]) -> dict[str, Any]:
     complete_address = record.get("complete_address") if isinstance(record.get("complete_address"), dict) else {}
     images: list[dict[str, str]] = []
     best_by_identity: dict[str, dict[str, str]] = {}
-    excluded_identities = {
-        image_identity(normalize_google_image_url(item["image"]))
-        for item in record.get("images", [])
-        if isinstance(item, dict) and isinstance(item.get("image"), str) and first_text(item.get("title")).casefold() in EXCLUDED_ASSET_TITLES
-    }
     thumbnail_raw = first_text(record.get("thumbnail"))
     thumbnail = normalize_google_image_url(thumbnail_raw) if thumbnail_raw else ""
     candidates = [("Thumbnail", record.get("thumbnail"))]
-    candidates.extend((first_text(item.get("title"), "Gallery"), item.get("image")) for item in record.get("images", []) if isinstance(item, dict) and first_text(item.get("title")).casefold() not in EXCLUDED_ASSET_TITLES)
+    candidates.extend((first_text(item.get("title"), "Gallery"), item.get("image")) for item in record.get("images", []) if isinstance(item, dict))
     for name, url in candidates:
         if not isinstance(url, str) or not url.strip():
             continue
         url = normalize_google_image_url(url)
         identity = image_identity(url)
-        if identity in excluded_identities:
-            continue
         existing = best_by_identity.get(identity)
-        if existing and image_resolution(existing["imgUrl"]) >= image_resolution(url):
-            continue
-        best_by_identity[identity] = {"name": name, "imgUrl": url, "type": image_type(url)}
+        if existing:
+            if existing["name"].casefold() in {"all", "thumbnail"} and name.casefold() not in {"all", "thumbnail"}:
+                existing["name"] = name
+            if image_resolution(existing["imgUrl"]) >= image_resolution(url):
+                continue
+        best_by_identity[identity] = {"name": name if not existing else existing["name"], "imgUrl": url, "type": image_type(url)}
     for index, item in enumerate(best_by_identity.values(), 1):
         images.append({"id": f"image-{index:02d}", **item})
     if not images:
