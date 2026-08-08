@@ -4,17 +4,14 @@ Instructions for coding agents that implement or modify this scraper-to-tenant c
 
 ## Purpose
 
-Convert every record in a Google Maps scraper JSON array into a Kofeo tenant folder:
+Convert every record in a Google Maps scraper JSON array into a Kofeo tenant file:
 
 ```txt
 result/{tenant-slug}/
-  config.json
-  assets.json
-  data.json
-  pages/
-    home.json
-    menu.json
+  tenant.json
 ```
+
+`tenant.json` contains `config`, `data`, `pages` (`home`, then `menu`), and `assets` in that root order.
 
 ## Read first
 
@@ -31,14 +28,14 @@ The target project's Kofeo TypeScript contract is authoritative. Do not invent f
 
 ## Required output
 
-`expected/` defines the required output coverage. Generated `config.json`, `assets.json`, `data.json`, `pages/home.json`, and `pages/menu.json` must contain all fields and sections represented there, with meaningful non-empty values, unless the authoritative Kofeo contract explicitly marks a field optional.
+`expected/` defines the required output coverage. Generated `tenant.json` paths `config`, `data`, `pages.home`, `pages.menu`, and `assets` must contain all fields and sections represented there, with meaningful non-empty values, unless the authoritative Kofeo contract explicitly marks a field optional.
 
 Keep data normalized:
 
-- Assets belong only in `assets.json`.
-- Products, categories, and reviews belong only in `data.json`.
+- Assets belong only in `assets`.
+- Products, categories, and reviews belong only in `data`.
 - Pages refer to source data only by IDs.
-- Never place a raw image URL in a page JSON file.
+- Never place a raw image URL in `pages.home` or `pages.menu`.
 - All IDs use lowercase kebab-case.
 
 ## Data rules
@@ -53,13 +50,13 @@ Copy or straightforwardly format these fields without an LLM:
 - `link` to `config.contact.mapsUrl`
 - `cid` to `config.cid`
 - `place_id` to `config.placeId`
-- `thumbnail` to `config.thumbnail` (normalized) and `assets.json`
+- `thumbnail` to `config.thumbnail` (normalized) and `assets.assets[]`
 - `latitude` / `longitude` to `config.latitude` / `config.longitude` (float or null)
 - `complete_address.city` to `config.city`
 - `review_rating` to `config.reviewRating` (float or null)
 - `website` to `config.website` (empty string when missing)
-- `user_reviews[]` to `data.json.reviews[]`; preserve reviewer name and review text
-- scraper images and thumbnail to `assets.json`
+- `user_reviews[]` to `data.reviews[]`; preserve reviewer name and review text
+- scraper images and thumbnail to `assets.assets[]`
 
 Use OpenAI only to fill content that the scraper cannot supply, including page copy, product descriptions, additional products, category presentation, theme values, labels, and other required non-factual fields. Every generated value must be grounded in the scraper record and must not contradict known facts.
 
@@ -100,9 +97,9 @@ A conversion is complete only when:
 - `config.slug` matches its folder name and `config.template` is `kofeo`.
 - All required expected/Kofeo fields are populated.
 - Every asset, category, product, and review reference resolves.
-- Page JSON contains no raw image URL.
-- Target-project validation succeeds: `rtk tsc --noEmit && rtk lint`.
+- `pages.home` and `pages.menu` contain no raw image URL.
+- Target-project validation succeeds after manual conversion to its current downstream five-file contract: `rtk tsc --noEmit && rtk lint`.
 
 ## Out of scope
 
-Do not build cross-platform enrichment, automatic tenant registration, a CMS, or changes to Kofeo template components unless explicitly requested.
+Store Front integration and conversion to its current downstream five-file contract remain manual. Do not build cross-platform enrichment, automatic tenant registration, a CMS, or changes to Kofeo template components unless explicitly requested.

@@ -1,12 +1,37 @@
 # Tenant generation rules
 
-Use this tenant as role model for new tenants using the `kofeo` template.
+Use these rules to generate tenant data for the `kofeo` template.
 
-The source of truth is `src/templates/kofeo/types/index.ts`. Runtime validation is owned by `src/templates/kofeo/lib/validate-data.ts` and selected through `config.template`. This document explains how to author matching tenant files; it does not define a separate schema.
+The source of truth is `src/templates/kofeo/types/index.ts`. Runtime validation is owned by `src/templates/kofeo/lib/validate-data.ts` and selected through `config.template`. This document explains how to author matching tenant data; it does not define a separate schema.
 
 General template architecture is documented in `src/templates/templates-rules.md`.
 
-## Required structure
+## Converter output
+
+The converter writes one file per tenant:
+
+```txt
+result/{tenant-slug}/
+  tenant.json
+```
+
+Its ordered root structure is:
+
+```json
+{
+  "config": {},
+  "data": {},
+  "pages": {
+    "home": {},
+    "menu": {}
+  },
+  "assets": {}
+}
+```
+
+## Current downstream Store Front contract
+
+Store Front currently uses a separate five-file source layout:
 
 ```txt
 src/tenants/<tenant-slug>/
@@ -18,7 +43,9 @@ src/tenants/<tenant-slug>/
     menu.json
 ```
 
-## File roles
+Converting `tenant.json` into this layout, copying it into Store Front, and registering the tenant are manual and out of scope for the converter.
+
+## Downstream file roles
 
 ### `config.json`
 
@@ -174,26 +201,28 @@ menuItemA
 
 Before finishing new tenant, verify:
 
-- Every `assetId` exists in `assets.json.assets[].id`.
-- Every `assetIds[]` value exists in `assets.json.assets[].id`.
-- Every `categoryId` exists in `data.json.categories[].id`.
-- Every `productIds[]` value exists in `data.json.products[].id`.
-- Every `reviewIds[]` value exists in `data.json.reviews[].id`.
+- Every `assetId` exists in `tenant.json` at `assets.assets[].id`.
+- Every `assetIds[]` value exists in `tenant.json` at `assets.assets[].id`.
+- Every `categoryId` exists in `tenant.json` at `data.categories[].id`.
+- Every `productIds[]` value exists in `tenant.json` at `data.products[].id`.
+- Every `reviewIds[]` value exists in `tenant.json` at `data.reviews[].id`.
 - `config.template` is `kofeo`.
 - `config.slug` matches tenant folder name.
 - `config.pages.products.slug` matches intended menu route.
 
 ## Do not
 
-- Do not put page content in `config.json`.
-- Do not duplicate products inside page JSON.
-- Do not duplicate reviews inside page JSON.
-- Do not put raw image URLs in `pages/home.json` or `pages/menu.json`.
+- Do not put page content in `config`.
+- Do not duplicate products inside `pages.home` or `pages.menu`.
+- Do not duplicate reviews inside `pages.home` or `pages.menu`.
+- Do not put raw image URLs in `pages.home` or `pages.menu`.
 - Do not use array tuples for products, reviews, or menu cards.
 - Do not use offset/limit for homepage menu preview.
 - Do not invent IDs without adding matching source data.
 
-## Generation steps
+## Manual downstream integration steps
+
+These Store Front integration steps operate on its current five-file contract and are not performed by the converter.
 
 1. Copy `src/tenants/example/` to `src/tenants/<tenant-slug>/`.
 2. Update `config.json` first.

@@ -1,20 +1,17 @@
 # UMKM Scraper-to-Tenant Converter
 
-Convert Google Maps scraper records into Kofeo tenant folders for the Store Front template.
+Convert Google Maps scraper records into Kofeo tenant data for the Store Front template.
 
 The converter reads a scraper JSON array and, for every record, writes:
 
 ```txt
 result/{tenant-slug}/
-  config.json
-  assets.json
-  data.json
-  pages/
-    home.json
-    menu.json
+  tenant.json
 ```
 
-Copying a generated folder into the target project's `src/tenants/{tenant-slug}/` stays manual.
+`tenant.json` contains the root keys in this order: `config`, `data`, `pages`, and `assets`. `pages` contains `home` followed by `menu`.
+
+Store Front currently uses a separate five-file tenant contract. Converting `tenant.json` into that source layout, copying it into `src/tenants/{tenant-slug}/`, and integrating it remain manual and out of scope.
 
 ## Menjalankan converter
 
@@ -102,7 +99,7 @@ Before changing the converter, read these files in the target project:
 
 This repository's `docs/templates-rules.md` and `docs/tenant-data-rules.md` explain the same architecture and authoring rules. The target project's TypeScript contract wins if they differ.
 
-`expected/` is the structural role model. Every field and section present in its `config.json`, `assets.json`, `data.json`, `pages/home.json`, and `pages/menu.json` must be present and non-empty in generated output, unless the target Kofeo contract explicitly makes that field optional.
+`expected/` is the structural role model for the current downstream Store Front contract. Every field and section represented there must be present and non-empty in the corresponding `tenant.json` paths (`config`, `data`, `pages.home`, `pages.menu`, and `assets`), unless the target Kofeo contract explicitly makes that field optional.
 
 ## Data priority
 
@@ -121,13 +118,13 @@ Examples of direct mappings:
 | `link` | `config.contact.mapsUrl` |
 | `cid` | `config.cid` |
 | `place_id` | `config.placeId` |
-| `thumbnail` | `config.thumbnail` (normalized), also `assets.json` |
+| `thumbnail` | `config.thumbnail` (normalized), also `assets.assets[]` |
 | `latitude` / `longitude` | `config.latitude` / `config.longitude` (float or null) |
 | `complete_address.city` | `config.city` |
 | `review_rating` | `config.reviewRating` (float or null) |
 | `website` | `config.website` |
-| `user_reviews[]` | `data.json.reviews[]` |
-| `images[]`, `thumbnail` | `assets.json.assets[]` |
+| `user_reviews[]` | `data.reviews[]` |
+| `images[]`, `thumbnail` | `assets.assets[]` |
 | enabled `about[].options[]` | homepage features grounded in real facilities |
 
 Use `open_hours` nowhere: the current Kofeo contract has no destination for it.
@@ -142,7 +139,7 @@ Use mined names first. OpenAI may create additional products only when required 
 
 ## Assets
 
-Use scraper `images[]` and `thumbnail` first. Create stable kebab-case asset IDs and reference them through `assetId` or `assetIds`; never put raw image URLs in page JSON.
+Use scraper `images[]` and `thumbnail` first. Create stable kebab-case asset IDs and reference them through `assetId` or `assetIds`; never put raw image URLs in `pages.home` or `pages.menu`.
 
 If scraper images are insufficient for the required Kofeo sections, the home slots are padded with gallery images from `resource/assets.json`, and product images are assigned from its category buckets (e.g. drink → coffee/non-coffe). No external image search is performed.
 
@@ -168,8 +165,8 @@ Before a conversion is complete, verify:
 - `config.template` is `kofeo` and `config.slug` matches the folder name.
 - All fields and sections required by the Kofeo contract and represented by `expected/` are populated.
 - Every `assetId`, `assetIds[]`, `categoryId`, `productIds[]`, and `reviewIds[]` resolves to existing data.
-- `pages/home.json` and `pages/menu.json` contain no raw image URLs.
-- After copying output into the target project, `rtk tsc --noEmit && rtk lint` passes.
+- `pages.home` and `pages.menu` contain no raw image URLs.
+- After manually converting `tenant.json` into the target project's current five-file source layout, `rtk tsc --noEmit && rtk lint` passes.
 
 ## Scope
 

@@ -3,6 +3,7 @@ from __future__ import annotations
 import argparse
 import json
 import logging
+import shutil
 from pathlib import Path
 from typing import Any
 
@@ -46,11 +47,18 @@ def convert(record: dict[str, Any], client: Any | None = None, *, enrich: bool =
 def write_output(output: dict[str, Any], root: Path, overwrite: bool) -> Path:
     tenant = root / "result" / output["slug"]
     LOGGER.info("Writing tenant files to %s", tenant)
-    if tenant.exists() and not overwrite:
-        raise FileExistsError(f"output already exists: {tenant}; use --overwrite")
-    (tenant / "pages").mkdir(parents=True, exist_ok=True)
-    for path, value in (("config.json", output["config"]), ("assets.json", output["assets"]), ("data.json", output["data"]), ("pages/home.json", output["home"]), ("pages/menu.json", output["menu"])):
-        (tenant / path).write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    if tenant.exists():
+        if not overwrite:
+            raise FileExistsError(f"output already exists: {tenant}; use --overwrite")
+        shutil.rmtree(tenant)
+    tenant.mkdir(parents=True, exist_ok=True)
+    bundle = {
+        "config": output["config"],
+        "data": output["data"],
+        "pages": {"home": output["home"], "menu": output["menu"]},
+        "assets": output["assets"],
+    }
+    (tenant / "tenant.json").write_text(json.dumps(bundle, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return tenant
 
 
